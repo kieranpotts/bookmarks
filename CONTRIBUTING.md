@@ -1,5 +1,7 @@
 # Contributing
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 ## Non-existent / example URLs in bookmark descriptions
 
 A bookmark's description text sometimes needs to mention a URL that isn't a

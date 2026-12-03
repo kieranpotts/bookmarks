@@ -1,5 +1,7 @@
 # Bookmarks
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 Interesting destinations on the interweb.
 
 -----
