@@ -1,0 +1,7 @@
+= Distributed data processing engines
+
+Engines for batch and stream processing of large datasets across clusters of
+machines.
+
+* https://flink.apache.org/[Apache Flink]
+* https://spark.apache.org/[Apache Spark]

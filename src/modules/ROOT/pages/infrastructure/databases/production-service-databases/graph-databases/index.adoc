@@ -2,7 +2,6 @@
 
 Databases that model data as nodes and relationships rather than tables.
 
-* https://spark.apache.org/[Apache Spark]
-* https://arangodb.com/[ArrangoDB]
+* https://arangodb.com/[ArangoDB]
 * https://neo4j.com/[neo4j]
 * https://github.com/twitter-archive/flockdb[FlockDB]

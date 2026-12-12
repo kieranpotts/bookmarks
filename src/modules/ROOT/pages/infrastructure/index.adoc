@@ -36,6 +36,10 @@ and running infrastructure, organized by category.
   Search engines and observability platforms for analyzing large volumes of data,
   logs, and telemetry.
 
+* xref:infrastructure/data-processing/index.adoc[*Distributed data processing engines*] +
+  Engines for batch and stream processing of large datasets across clusters of
+  machines.
+
 * xref:infrastructure/filesystem/index.adoc[*Distributed file systems*] +
   Distributed file systems for storing data across clusters of machines.
 

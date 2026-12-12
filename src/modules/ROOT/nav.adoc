@@ -89,6 +89,7 @@
 ***** xref:infrastructure/databases/production-service-databases/document-oriented-nosql-databases/index.adoc[Document-oriented (NoSQL) databases]
 ***** xref:infrastructure/databases/production-service-databases/graph-databases/index.adoc[Graph databases]
 ***** xref:infrastructure/databases/production-service-databases/relational-databases/index.adoc[Relational databases]
+*** xref:infrastructure/data-processing/index.adoc[Distributed data processing engines]
 *** xref:infrastructure/filesystem/index.adoc[Distributed file systems]
 *** xref:infrastructure/dns-cdn/index.adoc[Dns, cdns, reverse proxies]
 **** xref:infrastructure/dns-cdn/cdns-and-static-site-hosting/index.adoc[CDNs and static site hosting]
