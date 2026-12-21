@@ -5,5 +5,6 @@ Manifestos and sets of principles for how software should be built.
 * https://malleable.systems/[Malleable Systems Collective]
 * https://agilemanifesto.org/[Manifesto for Agile Software Development]
 * http://manifesto.softwarecraftsmanship.org/[Manifesto for Software Craftsmanship]
+* https://minimumcd.org/[Minimum Viable Continuous Delivery]
 * https://www.reactivemanifesto.org/[The Reactive Manifesto]
 * http://www.halfarsedagilemanifesto.org/[Manifesto for Half-Arsed Agile Software Development]
