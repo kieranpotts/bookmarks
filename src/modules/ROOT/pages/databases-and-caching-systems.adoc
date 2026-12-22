@@ -1,0 +1,18 @@
+= Databases and caching systems
+
+Databases and caching systems, organized by category.
+
+* https://db-engines.com/en/[DB-Engines]
+
+* xref:production-service-databases.adoc[*Production service databases*] +
+  Databases used to back production services and applications, organized by data
+  model.
+
+* xref:operational-databases.adoc[*Operational databases*] +
+  Databases used for operational data such as caching, metrics, and logs.
+
+* xref:analytical-databases.adoc[*Analytical databases*] +
+  Databases and storage systems built for analytical workloads, organized by type.
+
+* xref:distributed-databases.adoc[*Distributed databases*] +
+  Databases designed to scale horizontally across clusters of machines.

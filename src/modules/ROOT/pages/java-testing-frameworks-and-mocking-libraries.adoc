@@ -1,0 +1,9 @@
+= Java testing frameworks and mocking libraries
+
+Testing frameworks and mocking libraries for Java.
+
+* https://junit.org/junit5/[JUnit]
+* https://testng.org/[TestNG]
+* https://www.archunit.org/[ArchUnit]
+* https://site.mockito.org/[Mockito]
+* https://rest-assured.io/[REST Assured] for e2e HTTP API testing.

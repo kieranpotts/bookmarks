@@ -1,0 +1,27 @@
+= Unix shells
+
+Command-line shells that originate from, or are closely associated with, Unix.
+
+* xref:posix-shell.adoc[*POSIX shell*] +
+  The POSIX shell specification and related resources.
+
+* xref:bash.adoc[*Bash*] +
+  Reference material and guides for Bash.
+
+* xref:z-shell.adoc[*Z shell (Zsh)*] +
+  The Z shell (Zsh) and its popular configuration frameworks.
+
+* xref:c-shell.adoc[*C shell (csh and tsch)*] +
+  Resources on the C shell (csh) and its enhanced successor, tcsh.
+
+* xref:fish-shell.adoc[*Fish shell*] +
+  The friendly interactive shell (fish).
+
+* xref:kornshell.adoc[*KornShell*] +
+  The KornShell (ksh).
+
+* xref:qshell.adoc[*Qshell (qsh)*] +
+  IBM i's Qshell (qsh).
+
+* xref:other-unix-shells.adoc[*Other Unix shells*] +
+  Other Unix shells that don't fit neatly into the more common categories.

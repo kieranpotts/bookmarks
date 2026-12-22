@@ -1,0 +1,13 @@
+= Java frameworks and libraries
+
+Java frameworks, libraries, and project generators from third-party vendors.
+
+* xref:java-frameworks.adoc[*Java frameworks*] +
+  Application frameworks for Java, including Spring and its lighter-weight
+  alternatives.
+
+* xref:java-project-skeletons-starter-kits-and-generators.adoc[*Java project skeletons, starter kits and generators*] +
+  Tools for generating starter Java projects.
+
+* xref:java-libraries.adoc[*Java libraries*] +
+  Third-party Java libraries.

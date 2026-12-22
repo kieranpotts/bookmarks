@@ -1,0 +1,12 @@
+= Analytical databases
+
+Databases and storage systems built for analytical workloads, organized by type.
+
+* xref:data-warehouses.adoc[*Data warehouses (structured)*] +
+  Structured storage systems optimized for large-scale analytical queries.
+
+* xref:data-lakes.adoc[*Data lakes (unstructured)*] +
+  Storage systems for unstructured and semi-structured data at scale.
+
+* xref:gis-databases.adoc[*GIS databases*] +
+  Databases optimized for storing and querying geospatial data.

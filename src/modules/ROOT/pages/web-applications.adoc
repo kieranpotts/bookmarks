@@ -1,0 +1,14 @@
+= Web applications
+
+Applications and software platforms, organized by category.
+
+== Ecommerce systems
+
+* https://evershop.io/[EverShop]
+
+== Model-driven data administration interfaces
+
+* https://github.com/SoftwareBrothers/adminjs[AdminJS]
+
+== Content management systems
+

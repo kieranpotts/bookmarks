@@ -1,0 +1,13 @@
+= Client-side web frameworks
+
+Client-side JavaScript frameworks, organized by category.
+
+* https://perf-track.web.app/[Perf Track]
+
+* xref:component-based-web-frameworks.adoc[*Component-based web frameworks*] +
+  Component-based JavaScript frameworks. The major frameworks each have their own
+  page below; other, less common ones are listed directly.
+
+* xref:html-based-web-frameworks.adoc[*HTML-based web frameworks*] +
+  Frameworks that extend plain HTML with reactive behaviour, rather than requiring
+  a JavaScript-first component model.

@@ -1,0 +1,29 @@
+= DevOps lifecycle systems
+
+Tools and services that support the software delivery lifecycle, organized by
+category.
+
+* xref:all-in-one-devops-systems.adoc[*All-in-one DevOps systems*] +
+  Platforms that bundle source control, CI/CD, and project management into a
+  single DevOps system.
+
+* xref:code-repository-hosting.adoc[*Code repository hosting*] +
+  Hosted services for storing and collaborating on source code repositories.
+
+* xref:artifact-repositories.adoc[*Artifact repositories*] +
+  Repositories for storing and versioning build artifacts and binary packages.
+
+* xref:code-search.adoc[*Code search*] +
+  Search engines for finding code across public repositories.
+
+* xref:ci-cd-systems.adoc[*CI/CD systems (automation servers)*] +
+  Automation servers for building, testing, and deploying code as part of a CI/CD
+  pipeline.
+
+* xref:ci-cd-integrations.adoc[*CI/CD integrations (automation tools and services)*] +
+  Tools and services that integrate with CI/CD pipelines to automate specific
+  tasks.
+
+* xref:readme-integrations.adoc[*README integrations*] +
+  Badges and integrations for enriching README files with build status and other
+  metadata.

@@ -1,0 +1,37 @@
+= DNS, CDNs and reverse proxies
+
+DNS, CDN, and domain-related services and tools, organized by category.
+
+* https://www.cloudflare.com/en-gb/[Cloudflare]
+* https://www.iana.org/domains/root/db[Root Zone Database]
+
+* xref:cdns-and-static-site-hosting.adoc[*CDNs and static site hosting*] +
+  Content delivery networks and hosting platforms for static sites.
+
+* xref:reverse-proxies.adoc[*Reverse proxies*] +
+  Reverse proxy and caching servers for sitting in front of web applications.
+
+* xref:dns-hosting-services.adoc[*DNS hosting services*] +
+  Managed DNS hosting providers and public DNS resolvers.
+
+* xref:secondary-dns-services.adoc[*Secondary DNS (replication) services*] +
+  Services for replicating DNS zones across secondary providers for redundancy.
+
+* xref:dns-lookup.adoc[*DNS lookup*] +
+  Tools for looking up DNS records, WHOIS data, and DNS propagation status.
+
+* xref:dns-registrars-and-marketplaces.adoc[*DNS registrars and marketplaces*] +
+  Domain registrars and marketplaces for buying, selling, and registering domain
+  names.
+
+* xref:domain-name-generators.adoc[*Domain name generators*] +
+  Tools for brainstorming and generating available domain names.
+
+* xref:expired-domains-and-backorders.adoc[*Expired domains and backorders*] +
+  Services for catching or bidding on expired and backordered domain names.
+
+* xref:domain-name-valuation.adoc[*Domain name valuation*] +
+  Tools for estimating the market value of domain names.
+
+* xref:dns-tools.adoc[*DNS tools*] +
+  Tools for generating and managing DNS records.

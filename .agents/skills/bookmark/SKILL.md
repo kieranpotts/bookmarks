@@ -31,20 +31,22 @@ prompt the user for clarification.
   product name when the user does not supply one.
 
 - **Category — OPTIONAL.** The page the bookmark is filed under, given as a
-  path below `src/modules/ROOT/pages/`. Discover it by traversal when the user
-  does not name one.
+  page title or a filename in `src/modules/ROOT/pages/`. Discover it by
+  browsing the hubs when the user does not name one.
 
 ## Success criteria
 
-- Exactly one `index.adoc` file under `src/modules/ROOT/pages/` MUST carry a
-  new bullet of the form `* https://host/path[Label]` with the supplied URL.
+- Exactly one `.adoc` file in `src/modules/ROOT/pages/` MUST carry a new bullet
+  of the form `* https://host/path[Label]` with the supplied URL.
 
 - Re-reading the modified file MUST show the URL present and the bullet
   well-formed, so the change is confirmed rather than assumed.
 
-- Where a new category page was created, `src/modules/ROOT/nav.adoc` MUST carry
-  an `xref:` entry for it at the correct nesting depth. Where no page was
-  created, `nav.adoc` MUST be left untouched.
+- Where a new category page was created, it MUST be linked from at least one
+  hub page, and listed in both `src/modules/ROOT/nav.adoc` and the A–Z listing
+  in `src/modules/ROOT/pages/index.adoc`, in alphabetical order by title.
+  Where no page was created, `nav.adoc` and `index.adoc` MUST be left
+  untouched.
 
 - Files outside `src/modules/ROOT/` MUST NOT be modified, and the change MUST
   be left uncommitted in the working tree — no commit, push, or pull request.
@@ -60,16 +62,24 @@ prompt the user for clarification.
 2.  Choose a link label. Prefer the site or product name alone, adding a brief
     qualifier only where the name by itself is ambiguous.
 
-3.  Find the most appropriate category for the resource. Start at the root page,
-    `src/modules/ROOT/pages/index.adoc`, and traverse down the directory tree.
-    At each index, identify the next best internal link and follow it to the
-    next directory down. Read candidate `index.adoc` files until the best fit
-    is clear.
+3.  Find the most appropriate category for the resource. All pages live flat in
+    `src/modules/ROOT/pages/`, and are organized by hub pages that link to
+    narrower pages with `xref:`. Start at the hubs listed at the top of
+    `src/modules/ROOT/pages/index.adoc`, and follow the best-matching `xref:`
+    from each hub to the next, narrower page. The A–Z listing further down
+    `index.adoc` is a quick way to spot candidates by title. Read candidate
+    pages until the best fit is clear.
 
-    Prefer leaf category pages over their parents. But where the resource does
-    not fit any existing subcategory but does fit the parent category, use the
-    parent page. Where it fits neither, you MAY create a new category page
-    under an existing parent.
+    Prefer the narrowest matching page over the hubs that link to it. But where
+    the resource fits a hub and none of its narrower pages, use the hub. Where
+    it fits neither, you MAY create a new category page:
+
+    - Give it a self-describing title, eg. `= Rust web frameworks` rather than
+      `= Web frameworks` if it's specific to Rust.
+    - Name the file after the title, in kebab-case, omitting any
+      parenthetical, eg. `rust-web-frameworks.adoc`.
+    - Link to it from the hub (or hubs) it belongs under, matching the format
+      of the surrounding entries.
 
 4.  Where you have low confidence in the chosen category, or two or more
     candidates are equally good, prompt the user to make the final decision
@@ -85,19 +95,20 @@ prompt the user for clarification.
     alphabetically, or grouped with similar items — following the pattern of
     the surrounding file.
 
-6.  Update `src/modules/ROOT/nav.adoc` only if you created a new page. Add an
-    `xref:` entry at the correct nesting depth, matching the surrounding
-    entries. Most additions land on an existing page, in which case the
-    navigation needs no change.
+6.  Update `src/modules/ROOT/nav.adoc` and `src/modules/ROOT/pages/index.adoc`
+    only if you created a new page. Add an `xref:` entry to each, in
+    alphabetical order by title, matching the surrounding entries. Most
+    additions land on an existing page, in which case neither file needs to
+    change.
 
-7.  Verify the change by reading the modified `index.adoc` back. Report the
-    exact file path and the line added.
+7.  Verify the change by reading the modified page back. Report the exact file
+    path and the line added.
 
 ## Rules
 
-- You MUST file each bookmark under the deepest category that matches the
-  resource. The collection is organized hierarchically, and a link parked in a
-  parent category is effectively lost among broader entries.
+- You MUST file each bookmark on the narrowest page that matches the
+  resource. A link parked on a broad hub page is effectively lost among
+  broader entries.
 
 - You MUST use AsciiDoc link syntax of the form `* https://host/path[Label]`,
   because the published site renders these pages through Antora and a bare URL
@@ -126,4 +137,4 @@ prompt the user for clarification.
 
 - The user says: "Add bookmark: https://caddyserver.com/". You fetch the page,
   identify Caddy as a web server, and add `* https://caddyserver.com/[Caddy]`
-  to the "web servers" category page under `src/modules/ROOT/pages/`.
+  to `src/modules/ROOT/pages/web-http-servers.adoc`.

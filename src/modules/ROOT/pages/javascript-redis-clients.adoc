@@ -1,0 +1,6 @@
+= JavaScript Redis clients
+
+Client libraries for connecting to and querying Redis from Node.js.
+
+* https://github.com/luin/ioredis[ioredis]
+* https://redis.js.org/[node-redis]

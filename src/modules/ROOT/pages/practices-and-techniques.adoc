@@ -1,0 +1,15 @@
+= Practices and techniques
+
+Development practices and techniques, organized by topic.
+
+* xref:code-katas.adoc[*Code katas*] +
+  Short, repeatable coding exercises for practicing technique and problem-solving.
+
+* xref:refactoring.adoc[*Refactoring*] +
+  Resources on refactoring techniques and identifying code smells.
+
+* xref:test-driven-development.adoc[*Test-driven development*] +
+  Resources on test-driven development as a software design and testing practice.
+
+* xref:version-control-methodologies.adoc[*Version control methodologies*] +
+  Branching models, workflows, and conventions for using version control.

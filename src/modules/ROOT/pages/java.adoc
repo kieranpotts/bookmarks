@@ -1,0 +1,21 @@
+= Java
+
+Java, with links to JVMs and JDKs, tools, vendors, language specifications, and
+reference material.
+
+* xref:jvms-and-jdks.adoc[*JVMs and JDKs*] +
+  Java Virtual Machine implementations and Java Development Kit distributions from
+  Oracle and other vendors.
+
+* xref:java-tools.adoc[*Java tools*] +
+  Tools for building, testing, and managing Java projects.
+
+* xref:java-frameworks-and-libraries.adoc[*Java frameworks and libraries*] +
+  Java frameworks, libraries, and project generators from third-party vendors.
+
+* xref:java-language-specifications.adoc[*Java language specifications*] +
+  Java platform editions, plus the standards bodies and processes that define
+  them.
+
+* xref:java-reference.adoc[*Java reference*] +
+  Documentation and learning resources for Java.

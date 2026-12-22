@@ -20,12 +20,36 @@ an AsciiDoc/Antora content module and published via the `website` repo to
 
 - **`src/antora.yml`** — Antora component descriptor for this module.
 
-- **`src/modules/ROOT/nav.adoc`** — The page hierarchy. Antora uses it to
-  compute each page's breadcrumb ancestry when the site is built.
+- **`src/modules/ROOT/nav.adoc`** — The Antora navigation file. A flat,
+  alphabetical list of every page, which drives each page's breadcrumb trail.
 
-- **`src/modules/ROOT/pages/`** — One `index.adoc` per category, nested by topic.
+- **`src/modules/ROOT/pages/`** — One `.adoc` file per category, in a flat
+  directory. Some pages are *hubs* — broad categories that link out to
+  narrower pages with `xref:`, rather than (or as well as) listing bookmarks.
+
+- **`src/modules/ROOT/pages/index.adoc`** — The landing page. It lists the
+  top-level hubs, followed by an A–Z listing of every page.
 
 ## Rules
+
+- Pages MUST live directly under `src/modules/ROOT/pages/`. Subdirectories
+  MUST NOT be used to group pages — use hub pages instead.
+
+- Filenames MUST be kebab-case and match the page title, omitting any
+  parenthetical, eg. `= Infrastructure as code (IaC)` lives in
+  `infrastructure-as-code.adoc`.
+
+- Page titles MUST be self-describing, because a page's title no longer
+  inherits context from a parent directory. Prefer `= Java libraries` to
+  `= Libraries`.
+
+- Every page MUST be listed in both `nav.adoc` and the A–Z listing in
+  `index.adoc`, in alphabetical order by title. A page added to, removed
+  from, or renamed in one MUST be changed in the other too.
+
+- Every page other than `index.adoc` SHOULD be linked from at least one hub
+  page, so it can be reached by browsing. A page MAY be linked from more than
+  one hub.
 
 - New bookmark entries MUST be added as a valid AsciiDoc bullet in the format
   `* https://.../[Label]`.

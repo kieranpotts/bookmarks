@@ -1,0 +1,40 @@
+= Web frameworks
+
+Web application frameworks and related tooling, organized by category.
+
+* https://todomvc.com/[TodoMVC]
+
+* xref:server-side-web-frameworks.adoc[*Server-side web frameworks*] +
+  Server-side frameworks, mostly for Node.js. Express and Fastify have their own
+  dedicated pages.
+
+* xref:client-side-web-frameworks.adoc[*Client-side web frameworks*] +
+  Client-side JavaScript frameworks, organized by category.
+
+* xref:other-web-ui-frameworks.adoc[*Other web UI frameworks*] +
+  Web UI frameworks that don't fit the other categories, including Java-based and
+  platform-specific toolkits.
+
+* xref:static-site-generators.adoc[*Static-site generators*] +
+  Static-site generators that aren't based on a component framework, including
+  tools focused on technical documentation and books.
+
+* xref:web-game-engines-vr-and-ar.adoc[*Web game engines, VR and AR*] +
+  Game engines and frameworks for building web-based games, VR, and AR
+  experiences.
+
+* xref:frontend-starter-kits.adoc[*Frontend starter kits*] +
+  Framework-agnostic starter kits and boilerplates for bootstrapping frontend
+  projects.
+
+* xref:full-stack-web-frameworks.adoc[*Full-stack web frameworks*] +
+  Full-stack frameworks and libraries that blur the line between client and server
+  code.
+
+* xref:web-meta-frameworks.adoc[*Web meta-frameworks*] +
+  Meta-frameworks built on top of React, Vue, Angular, and other component
+  frameworks, adding routing, SSR, and other conventions.
+
+* xref:email-design-frameworks.adoc[*Email design frameworks*] +
+  Frameworks and tools for building HTML emails that render consistently across
+  email clients.

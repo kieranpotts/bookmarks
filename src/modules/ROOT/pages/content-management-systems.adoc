@@ -1,0 +1,29 @@
+= Content management systems (CMS)
+
+Content management systems (CMS), organized by category.
+
+* xref:blogging-and-personal-publishing-platforms.adoc[*Blogging and personal publishing platforms*] +
+  Hosted platforms for blogging and personal publishing.
+
+* xref:database-cms-web-front-ends.adoc[*Database CMS + web front-ends*] +
+  CMSes that pair a database back-end with a bundled web front-end.
+
+* xref:flat-file-and-git-based-cmses.adoc[*Flat-file and Git-based CMSes*] +
+  CMSes that store content as flat files, often version-controlled in Git, rather
+  than in a database.
+
+* xref:visual-cmses.adoc[*Visual CMSes*] +
+  Visual, drag-and-drop CMSes for building pages without writing code.
+
+* xref:headless-cmses.adoc[*Headless CMSes*] +
+  Headless CMSes that expose content via an API, decoupled from any particular
+  front-end.
+
+* xref:self-publishing.adoc[*Self-publishing*] +
+  Platforms for self-publishing books, independent of a traditional publisher.
+
+* xref:static-site-generation-cmses.adoc[*Static-site generation CMSes*] +
+  CMSes dedicated to generating static sites, with no server-side runtime.
+
+* xref:translation-management-systems.adoc[*Translation management systems*] +
+  Translation management systems for localizing content.

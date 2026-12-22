@@ -1,0 +1,37 @@
+= Artificial intelligence (AI)
+
+Tools and services for building with and using AI, organized by category.
+
+* xref:ai-model-managers.adoc[*AI model managers*] +
+  Model managers are runtime environments for running and managing large language
+  models locally. They provide tooling for model management, deployment,
+  configuration, and inference optimization—allowing you to run open-source models
+  on your own hardware with ease.
+
+* xref:ai-agents.adoc[*AI agents*] +
+  AI agent products and chat-based assistants for research, coding, and general-
+  purpose tasks.
+
+* xref:ai-agent-frameworks-and-sdks.adoc[*AI agent frameworks and SDKs*] +
+  Libraries, SDKs, and platforms for building and running custom AI agents,
+  from general-purpose and multi-agent frameworks to vendor SDKs and
+  self-hosted harnesses.
+
+* xref:ai-evals-tools.adoc[*AI evals tools*] +
+  Libraries and platforms for evaluating LLM applications and AI agents,
+  including trajectory scoring, LLM-as-judge metrics, and production tracing.
+
+* xref:ai-agent-skills-instructions-and-custom-prompts.adoc[*AI agent skills, instructions and custom prompts*] +
+  Standards, directories, and examples for packaging agent skills, instructions,
+  and custom prompts.
+
+* xref:ai-models.adoc[*AI models*] +
+  Large language models, from both commercial and open-source providers.
+
+* xref:ai-benchmarks-and-leaderboards.adoc[*AI benchmarks and leaderboards*] +
+  Public benchmarks and cross-provider aggregators for comparing AI model
+  capability, speed, and price.
+
+* xref:ai-front-ends.adoc[*AI front-ends*] +
+  Front-end applications for interacting with large language models, providing a
+  chat interface on top of one or more model backends.

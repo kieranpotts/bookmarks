@@ -1,0 +1,8 @@
+= JavaScript queue data structures
+
+Lightweight in-memory queue and priority queue data structure libraries for
+JavaScript.
+
+* https://github.com/mourner/flatqueue[flatqueue]
+* https://github.com/mourner/tinyqueue/[tinyqueue]
+* https://github.com/luciopaiva/heapify/[Heapify]

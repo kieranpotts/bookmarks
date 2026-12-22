@@ -1,0 +1,13 @@
+= Text serialization formats
+
+Human-readable, text-based serialization formats, organized by format.
+
+* xref:yaml.adoc[*YAML*] +
+  The YAML data serialization format.
+
+* xref:configuration-file-formats.adoc[*Configuration file formats*] +
+  Text-based formats designed specifically for application configuration files.
+
+* xref:json.adoc[*JSON*] +
+  JSON itself, plus the related formats, token standards, and tools built around
+  it.

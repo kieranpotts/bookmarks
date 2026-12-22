@@ -1,0 +1,41 @@
+= Utilities
+
+Command-line tools and utilities, organized by category.
+
+* xref:command-line-password-managers.adoc[*Command-line password managers*] +
+  Command-line tools for managing passwords and secrets.
+
+* xref:pagers.adoc[*Pagers*] +
+  Command-line pagers for viewing diffs and paginated output.
+
+* xref:prompt-theme-engines.adoc[*Prompt theme engines (multi-shell)*] +
+  Shell prompt theming engines, most of which work across multiple shells.
+
+* xref:terminal-multiplexers.adoc[*Terminal multiplexers*] +
+  Terminal multiplexers for managing multiple terminal sessions.
+
+* xref:file-transfer-utilities.adoc[*File transfer utilities*] +
+  Command-line tools for transferring and syncing files, including to and from
+  cloud storage.
+
+* xref:text-editors.adoc[*Text editors (CLI)*] +
+  Command-line text editors.
+
+* xref:structured-data-parsers.adoc[*Structured data parsers*] +
+  Command-line parsers for querying and transforming structured data such as JSON
+  and YAML.
+
+* xref:web-http-clients.adoc[*Web/HTTP clients*] +
+  Command-line HTTP clients for making web requests.
+
+* xref:regex-engines.adoc[*Regex engines*] +
+  Regular expression engines and libraries.
+
+* xref:spelling-and-grammar-checkers.adoc[*Spelling and grammar checkers*] +
+  Spelling and grammar checking tools.
+
+* xref:text-processing.adoc[*Text processing*] +
+  Command-line tools for processing and transforming text.
+
+* xref:image-and-multimedia-processing.adoc[*Image and multimedia processing*] +
+  Command-line tools for processing and converting images, audio, and video.

@@ -1,0 +1,6 @@
+= Browser data storage
+
+Libraries for storing and querying data locally in the browser.
+
+* https://sql.js.org/#/[SQL.js]
+

@@ -1,0 +1,18 @@
+= Platforms
+
+Operating systems, runtimes, and application platforms, organized by category.
+
+* xref:cross-platform-application-development.adoc[*Cross-platform application development*] +
+  Frameworks and tools for building applications that run on multiple platforms
+  from a single codebase, organized by how they execute.
+
+* xref:operating-systems.adoc[*Operating systems*] +
+  Native operating systems, organized by platform.
+
+* xref:the-web-platform.adoc[*The web platform*] +
+  Tools, runtimes, standards, and reference material related to the web platform
+  itself, organized by category.
+
+* xref:machine-learning-platforms.adoc[*Machine learning platforms*] +
+  Frameworks and libraries for building, training, and running machine learning
+  models.

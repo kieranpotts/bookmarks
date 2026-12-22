@@ -1,0 +1,45 @@
+= Services
+
+Third-party services and APIs for software projects, organized by category.
+
+* xref:backend-as-a-service.adoc[*Backend-as-a-service (BaaS)*] +
+  Backend-as-a-service platforms providing hosted infrastructure for applications.
+
+* xref:application-usage-analytics.adoc[*Application usage analytics*] +
+  Services for tracking and analyzing how users interact with applications.
+
+* xref:avatar-services.adoc[*Avatar services*] +
+  Services for generating or resolving user avatar images.
+
+* xref:event-gateways-and-webhook-services.adoc[*Event gateways and webhook services*] +
+  Services for managing, routing, and debugging webhooks and event delivery.
+
+* xref:feature-flag-management.adoc[*Feature flag management*] +
+  Services for managing feature flags and controlled rollouts.
+
+* xref:form-hosting-and-capture.adoc[*Form hosting and capture*] +
+  Services for hosting forms and capturing submissions without building a backend.
+
+* xref:live-chat-systems.adoc[*Live chat systems*] +
+  Live chat and customer messaging platforms for websites and applications.
+
+* xref:payments-and-money-services.adoc[*Payments and money services*] +
+  Services for processing payments and working with currency exchange rates.
+
+* xref:push-notifications-services.adoc[*Push notifications services*] +
+  Services for sending push notifications to devices and applications.
+
+* xref:text-messaging-services.adoc[*Text messaging (SMS) services*] +
+  Services for sending and receiving SMS and text messages.
+
+* xref:transactional-email.adoc[*Transactional email*] +
+  Services for sending transactional emails from applications.
+
+* xref:sso-user-authentication-and-authorization.adoc[*SSO, user authentication and authorization*] +
+  Services for single sign-on, authentication, and authorization.
+
+* xref:two-factor-authentication.adoc[*Two-factor authentication*] +
+  Services for adding two-factor authentication to applications.
+
+* xref:validation-and-verification-services.adoc[*Validation and verification services*] +
+  Services for validating and verifying data such as email addresses and language.

@@ -1,0 +1,18 @@
+= Email
+
+Email tools and services, organized by category.
+
+* xref:mailboxes.adoc[*Mailboxes*] +
+  Hosted mailbox providers.
+
+* xref:temporary-email-addresses.adoc[*Temporary email addresses*] +
+  Services for generating disposable, temporary email addresses.
+
+* xref:email-marketing-and-newsletters.adoc[*Email marketing and newsletters*] +
+  Email marketing platforms for sending newsletters and campaigns.
+
+* xref:mailing-list-systems.adoc[*Mailing list systems*] +
+  Software for running mailing lists and discussion groups.
+
+* xref:mail-servers.adoc[*Mail servers*] +
+  Self-hosted mail server software.

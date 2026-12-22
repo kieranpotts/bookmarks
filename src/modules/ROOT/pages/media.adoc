@@ -1,0 +1,62 @@
+= Media
+
+Publications, communities, and other sources of information, organized by type.
+
+* xref:professional-bodies.adoc[*Professional bodies*] +
+  Professional bodies and associations for standards and community.
+
+* xref:blogs.adoc[*Blogs*] +
+  Corporate and individual blogs covering engineering insight and commentary.
+
+* xref:books.adoc[*Books*] +
+  Books, book series, and publishers covering software engineering knowledge.
+
+* xref:bootcamps.adoc[*Bootcamps*] +
+  Coding bootcamps for career-changers.
+
+* xref:cheat-sheets.adoc[*Cheat sheets*] +
+  Cheat sheets and quick-reference materials for common syntax and concepts.
+
+* xref:comics.adoc[*Comics*] +
+  Comics and webcomics about software and technology.
+
+* xref:courses.adoc[*Courses*] +
+  Online courses and learning platforms for building skills.
+
+* xref:conferences-and-events.adoc[*Conferences and events*] +
+  Conferences and events in software engineering and technology.
+
+* xref:forums-and-social-networks.adoc[*Forums and social networks*] +
+  Forums and community sites for developer discussion.
+
+* xref:journals-and-research.adoc[*Journals and research*] +
+  Academic journals and publications covering computing research.
+
+* xref:magazines.adoc[*Magazines*] +
+  Magazines and news publications for industry and technology coverage.
+
+* xref:meetups.adoc[*Meetups*] +
+  Meetup groups for local networking and events.
+
+* xref:podcasts.adoc[*Podcasts*] +
+  Podcasts covering software engineering news and commentary.
+
+* xref:product-launches.adoc[*Product launches*] +
+  Sites for discovering and tracking new product and tool launches.
+
+* xref:social-news.adoc[*Social news*] +
+  Social news and link-aggregation sites for technology discussion.
+
+* xref:trends-and-surveys.adoc[*Trends and surveys*] +
+  Surveys and indexes tracking trends in languages, tools, and technology
+  adoption.
+
+* xref:user-groups.adoc[*User groups*] +
+  User groups for community and networking.
+
+* xref:wikis-and-bodies-of-knowledge.adoc[*Wikis and bodies of knowledge*] +
+  Wikis and reference works documenting software engineering knowledge, folklore,
+  and terminology.
+
+* xref:computing-history-archives.adoc[*Computing history archives*] +
+  Archived sites and snapshots of historical computing and software, for context.

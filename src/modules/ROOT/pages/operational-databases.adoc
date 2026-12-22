@@ -1,0 +1,12 @@
+= Operational databases
+
+Databases used for operational data such as caching, metrics, and logs.
+
+* xref:key-value-stores-and-in-memory-object-caches.adoc[*Key-value stores and in-memory object caches*] +
+  Key-value stores and in-memory caches for fast reads and writes.
+
+* xref:time-series-databases.adoc[*Time series databases*] +
+  Databases optimized for storing and querying time-stamped metrics.
+
+* xref:logs-and-search-databases.adoc[*Logs and search databases*] +
+  Databases specialized for indexing and searching log and text data.

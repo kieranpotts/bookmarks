@@ -1,5 +1,0 @@
-= Object-relational mapping (ORM)
-
-Object-relational mapping (ORM) libraries for JavaScript and TypeScript.
-
-* https://typeorm.io/[TypeORM]

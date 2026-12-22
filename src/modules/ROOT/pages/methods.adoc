@@ -1,0 +1,26 @@
+= Methods
+
+Approaches, principles, and frameworks for how software is designed, built, and
+measured, organized by type.
+
+* xref:architecture-and-design.adoc[*Architecture and design*] +
+  Frameworks, guides, and associations for software architecture and design,
+  organized by topic.
+
+* xref:principles-and-manifestos.adoc[*Principles and manifestos*] +
+  Manifestos and sets of principles for how software should be built.
+
+* xref:ways-of-working-frameworks.adoc[*Ways of working frameworks*] +
+  Frameworks and methodologies for organizing how software teams work.
+
+* xref:practices-and-techniques.adoc[*Practices and techniques*] +
+  Development practices and techniques, organized by topic.
+
+* xref:productivity-measurement-frameworks.adoc[*Productivity measurement frameworks*] +
+  Frameworks for measuring developer and team productivity.
+
+* xref:surveys-and-research.adoc[*Surveys and research*] +
+  Survey-based research reports on the state of software development.
+
+* xref:open-source.adoc[*Open source*] +
+  Guides, organizations, and license references relating to open source software.

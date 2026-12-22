@@ -1,0 +1,5 @@
+= Log and metrics data analysis tools
+
+Tools for exploring and visualizing indexed log and metrics data.
+
+* https://www.elastic.co/kibana[Kibana]

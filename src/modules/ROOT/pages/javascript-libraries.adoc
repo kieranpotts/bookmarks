@@ -1,0 +1,222 @@
+= JavaScript libraries
+
+Third-party JavaScript and TypeScript libraries for server-side runtimes,
+organized by category.
+
+* https://nodejstoolbox.com/[Node.js Toolbox]
+
+* xref:javascript-utility-and-functional-programming-libraries.adoc[*JavaScript utility and functional programming libraries*] +
+  General-purpose utility and functional programming libraries for JavaScript,
+  covering common data manipulation, composition, and functional helpers.
+
+* xref:javascript-polyfills-and-shims.adoc[*JavaScript polyfills and shims*] +
+  Polyfills and shims for ECMAScript features not natively supported in all
+  environments.
+
+* xref:asynchronous-javascript.adoc[*Asynchronous JavaScript (Promises)*] +
+  Libraries for managing asynchronous control flow and promise-based patterns in
+  JavaScript, including circuit breakers and effect systems.
+
+* xref:javascript-authentication-libraries.adoc[*JavaScript authentication libraries*] +
+  Libraries and frameworks for authenticating users in JavaScript and Node.js
+  applications, including session management and OAuth strategies.
+
+* xref:javascript-authorization-libraries.adoc[*JavaScript authorization libraries*] +
+  Libraries for implementing authorization, permissions, and access control rules
+  in JavaScript applications.
+
+* xref:javascript-browser-automation-and-web-scraping.adoc[*JavaScript browser automation and web scraping*] +
+  Tools for automating browsers and scraping web pages, from full browser
+  automation frameworks to lightweight HTML scrapers.
+
+* xref:javascript-cli-frameworks.adoc[*JavaScript CLI frameworks*] +
+  Libraries for building command-line interfaces in Node.js, covering argument
+  parsing, interactive prompts, and terminal colour output.
+
+* xref:javascript-color-manipulation.adoc[*JavaScript color manipulation*] +
+  Libraries for parsing, converting, and manipulating colour values in JavaScript.
+
+* xref:javascript-parallelism.adoc[*JavaScript parallelism (worker threads)*] +
+  Libraries for running parallel work using worker threads in JavaScript.
+
+* xref:javascript-configuration-and-env-loaders.adoc[*JavaScript configuration and env loaders*] +
+  Libraries for loading and validating application configuration from environment
+  variables and config files.
+
+* xref:javascript-cookie-libraries.adoc[*JavaScript cookie libraries*] +
+  Libraries for parsing, serializing, and managing HTTP cookies in JavaScript.
+
+* xref:javascript-data-structures-entities-and-value-objects.adoc[*JavaScript data structures, entities and value objects*] +
+  Libraries for defining data structures, entities, and value objects in
+  JavaScript, including immutable data, enums, and typed models.
+
+* xref:javascript-database-and-storage-abstractions.adoc[*JavaScript database and storage abstractions*] +
+  Libraries for abstracting database access, including ORMs, query builders, and
+  database-specific clients.
+
+* xref:javascript-postgresql-clients.adoc[*JavaScript PostgreSQL clients*] +
+  Client libraries for connecting to and querying PostgreSQL from Node.js.
+
+* xref:javascript-object-relational-mapping.adoc[*JavaScript object-relational mapping (ORM)*] +
+  Object-relational mapping (ORM) libraries for JavaScript and TypeScript.
+
+* xref:javascript-query-builders.adoc[*JavaScript query builders*] +
+  SQL query builder libraries for JavaScript and TypeScript.
+
+* xref:javascript-redis-clients.adoc[*JavaScript Redis clients*] +
+  Client libraries for connecting to and querying Redis from Node.js.
+
+* xref:javascript-sqlite-clients.adoc[*JavaScript SQLite clients*] +
+  Client libraries for working with SQLite databases in Node.js.
+
+* xref:javascript-database-drivers.adoc[*JavaScript database drivers*] +
+  Low-level database driver libraries for connecting to and querying specific
+  database engines from Node.js.
+
+* xref:javascript-datetime-libraries.adoc[*JavaScript datetime libraries*] +
+  Libraries for parsing, formatting, and manipulating dates and times in
+  JavaScript.
+
+* xref:javascript-dependency-injection-and-service-locators.adoc[*JavaScript dependency injection and service locators*] +
+  Libraries implementing dependency injection, service locator, and inversion of
+  control patterns in JavaScript.
+
+* xref:javascript-text-diffing-libraries.adoc[*Diffing (Text) libraries*] +
+  Libraries for computing and rendering differences between text content.
+
+* xref:javascript-dom-implementations-and-fakes.adoc[*JavaScript DOM implementations and fakes*] +
+  Libraries that implement or fake the DOM outside a browser, for testing and
+  server-side use.
+
+* xref:javascript-email-delivery.adoc[*JavaScript email delivery*] +
+  Libraries for sending email from Node.js applications.
+
+* xref:javascript-event-emitters-and-pub-sub.adoc[*JavaScript event emitters and pub/sub*] +
+  Libraries implementing event emitter and publish/subscribe patterns in
+  JavaScript.
+
+* xref:javascript-feature-and-runtime-detection.adoc[*JavaScript feature and runtime detection*] +
+  Libraries for detecting browser/runtime features, user agents, and execution
+  environments in JavaScript.
+
+* xref:javascript-file-archiving-and-compression.adoc[*JavaScript file archiving and compression*] +
+  Libraries for creating, reading, and compressing archive files such as zip, in
+  JavaScript.
+
+* xref:javascript-file-type-detection.adoc[*JavaScript file type detection*] +
+  Libraries for detecting file types and MIME types from file content in
+  JavaScript.
+
+* xref:javascript-form-and-file-upload-processing.adoc[*JavaScript form and file upload processing*] +
+  Libraries for parsing multipart form data and handling file uploads in Node.js.
+
+* xref:javascript-geospatial-analysis.adoc[*JavaScript geospatial analysis*] +
+  Libraries for geospatial analysis and geometric calculations in JavaScript.
+
+* xref:javascript-graphics-libraries.adoc[*JavaScript graphics libraries*] +
+  Libraries for rendering 2D graphics in JavaScript.
+
+* xref:javascript-cryptography-and-hashing.adoc[*JavaScript cryptography and hashing*] +
+  Libraries for cryptographic operations and hashing in JavaScript.
+
+* xref:javascript-hot-module-reloading-libraries.adoc[*JavaScript hot module reloading libraries*] +
+  Libraries that add hot module reloading to Node.js applications during
+  development.
+
+* xref:javascript-http-and-websocket-clients.adoc[*JavaScript HTTP and WebSocket clients*] +
+  HTTP and WebSocket client libraries for making network requests from JavaScript
+  and Node.js.
+
+* xref:javascript-http-and-websocket-servers.adoc[*JavaScript HTTP and WebSocket servers*] +
+  Libraries and tools for running HTTP and WebSocket servers in Node.js, including
+  lightweight static file servers.
+
+* xref:javascript-image-generation-and-processing.adoc[*JavaScript image generation and processing*] +
+  Libraries for generating, processing, and optimizing images in Node.js.
+
+* xref:javascript-internationalization-and-localization.adoc[*JavaScript internationalization and localization*] +
+  Libraries for internationalization and localization of JavaScript applications.
+
+* xref:jsx-implementations.adoc[*JSX implementations*] +
+  Alternative implementations of JSX outside the React ecosystem.
+
+* xref:javascript-jwt-libraries.adoc[*JavaScript JWT libraries*] +
+  Libraries for creating, signing, and verifying JSON Web Tokens (JWT) in
+  JavaScript.
+
+* xref:javascript-logging.adoc[*JavaScript logging*] +
+  Logging libraries and frameworks for Node.js applications.
+
+* xref:javascript-machine-learning.adoc[*JavaScript machine learning*] +
+  Libraries for machine learning and numerical computation in JavaScript.
+
+* xref:javascript-numbers-money-and-currency-libraries.adoc[*JavaScript numbers, money and currency libraries*] +
+  Libraries for working with numbers, money, durations, and currency in
+  JavaScript.
+
+* xref:javascript-parser-and-compiler-libraries.adoc[*JavaScript parser and compiler libraries*] +
+  Parsers and compilers for various data formats and languages, including
+  spreadsheets, BSON, and expression parsing.
+
+* xref:javascript-pdf-generation.adoc[*JavaScript PDF generation*] +
+  Libraries for generating and manipulating PDF documents in JavaScript.
+
+* xref:javascript-queue-data-structures.adoc[*JavaScript queue data structures*] +
+  Lightweight in-memory queue and priority queue data structure libraries for
+  JavaScript.
+
+* xref:javascript-qr-code-generation.adoc[*JavaScript QR code generation*] +
+  Libraries for generating QR codes in JavaScript.
+
+* xref:javascript-random-value-uuid-and-secret-generation.adoc[*JavaScript random value, UUID and secret generation*] +
+  Libraries for generating random values, UUIDs, passwords, hashes, and other
+  secrets in JavaScript.
+
+* xref:javascript-reactive-programming-libraries.adoc[*JavaScript reactive programming libraries*] +
+  Libraries implementing reactive programming patterns and observables in
+  JavaScript.
+
+* xref:javascript-in-process-schedulers.adoc[*JavaScript in-process schedulers*] +
+  Libraries for scheduling recurring in-process tasks using cron-like syntax in
+  Node.js.
+
+* xref:javascript-screen-capture.adoc[*JavaScript screen capture*] +
+  Libraries for capturing screenshots from Node.js.
+
+* xref:javascript-input-sanitization-and-security.adoc[*JavaScript input sanitization and security*] +
+  Libraries for sanitizing untrusted input and mitigating security vulnerabilities
+  such as XSS in JavaScript.
+
+* xref:javascript-server-sent-events.adoc[*JavaScript server-sent events (SSE)*] +
+  Libraries for implementing server-sent events (SSE) in Node.js.
+
+* xref:javascript-shell-scripting-and-execution.adoc[*JavaScript shell scripting and execution*] +
+  Libraries for scripting shell commands and executing child processes from
+  JavaScript.
+
+* xref:javascript-ssh-libraries.adoc[*JavaScript SSH libraries*] +
+  Libraries for implementing and abstracting SSH clients in Node.js.
+
+* xref:javascript-syntax-parsing-and-highlighting.adoc[*JavaScript syntax parsing and highlighting*] +
+  Libraries for parsing and syntax-highlighting code in JavaScript.
+
+* xref:javascript-task-and-job-queues.adoc[*JavaScript task and job queues*] +
+  Libraries for running background task and job queues in Node.js, typically
+  backed by Redis or a database.
+
+* xref:javascript-validation-and-assertions.adoc[*JavaScript validation and assertions*] +
+  General-purpose libraries for validating values and making assertions in
+  JavaScript.
+
+* xref:javascript-object-and-schema-validation.adoc[*JavaScript object and schema validation*] +
+  Libraries for validating and parsing object shapes and schemas in JavaScript.
+
+* xref:javascript-json-schema-validation.adoc[*JSON schema validation*] +
+  Libraries for validating data against JSON Schema in JavaScript.
+
+* xref:javascript-visual-diff-and-regression-testing.adoc[*JavaScript visual diff and regression testing*] +
+  Libraries for visual diffing and regression testing, such as comparing rendered
+  output between versions.
+
+* xref:javascript-middleware-systems.adoc[*JavaScript middleware systems*] +
+  Libraries for composing middleware pipelines in Node.js applications.

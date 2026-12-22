@@ -1,0 +1,46 @@
+= Languages
+
+Programming, scripting, markup, and other formal languages, organized by type.
+
+* xref:data-interchange-formats.adoc[*Data interchange formats*] +
+  Formats and specifications for exchanging structured data between systems,
+  including linked data and RDF-based standards.
+
+* xref:interface-definition-languages.adoc[*Interface definition languages*] +
+  Languages and specifications for describing the interfaces of web service APIs.
+
+* xref:programming-and-scripting-languages.adoc[*Programming and scripting languages*] +
+  Programming and scripting languages, grouped by family or ecosystem.
+
+* xref:shells-and-command-languages.adoc[*Shells and command languages*] +
+  Command shells and scripting languages for interacting with an operating system,
+  organized by platform and type.
+
+* xref:domain-specific-scripting-languages.adoc[*Domain-specific scripting languages*] +
+  Scripting languages built for a narrow purpose rather than general-purpose
+  programming, such as text processing.
+
+* xref:visual-programming-languages-and-tools.adoc[*Visual programming languages and tools*] +
+  Languages and tools for programming visually rather than by writing text-based
+  code.
+
+* xref:schema-languages.adoc[*Schema languages*] +
+  Languages for defining and validating the structure of data, including JSON
+  Schema.
+
+* xref:serialization-languages.adoc[*Serialization languages*] +
+  Formats for converting data to and from a storable or transmittable
+  representation, organized by encoding type.
+
+* xref:style-sheet-languages.adoc[*Style sheet languages*] +
+  Languages for controlling the presentation of documents, principally CSS.
+
+* xref:text-encoding-systems.adoc[*Text encoding systems*] +
+  Character encoding standards and tools for working with Unicode and text data.
+
+* xref:text-markup-languages.adoc[*Text markup languages*] +
+  Languages for annotating text with structure and formatting, from lightweight
+  wiki syntax to full typesetting systems.
+
+* xref:query-languages.adoc[*Query languages*] +
+  Languages for querying data, graphs, and codebases.

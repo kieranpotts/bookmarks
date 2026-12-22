@@ -1,0 +1,5 @@
+= Python standards
+
+Python Enhancement Proposals (PEPs) and other Python style guides.
+
+* https://peps.python.org/pep-0008/[PEP 8]

@@ -1,0 +1,75 @@
+= JavaScript tools
+
+Tools for building, running, and maintaining JavaScript and TypeScript projects,
+organized by category.
+
+* xref:javascript-benchmarking-and-runtime-analysis.adoc[*JavaScript benchmarking and runtime analysis*] +
+  Tools for benchmarking JavaScript code and analyzing runtime performance.
+
+* xref:javascript-build-tools-and-task-runners.adoc[*JavaScript build tools and task runners*] +
+  Build tools and task runners for automating JavaScript project workflows.
+
+* xref:javascript-single-executables.adoc[*JavaScript single executables*] +
+  Tools for packaging Node.js applications into standalone executables.
+
+* xref:javascript-code-editors-and-ides.adoc[*JavaScript code editors and IDEs*] +
+  Code editors and IDEs for JavaScript and TypeScript development.
+
+* xref:javascript-code-sandboxes-playgrounds-and-repls.adoc[*JavaScript code sandboxes, playgrounds and REPLs*] +
+  Online sandboxes, playgrounds, and REPLs for quickly running and sharing
+  JavaScript code.
+
+* xref:javascript-compilers-transpilers-and-parsers.adoc[*JavaScript compilers, transpilers and parsers*] +
+  Compilers, transpilers, and parsers for JavaScript and TypeScript source code.
+
+* xref:javascript-runtime-transpilers-and-module-loaders.adoc[*JavaScript runtime transpilers and module loaders*] +
+  Tools for transpiling and loading modules on the fly at runtime.
+
+* xref:javascript-development-lifecycle-automation.adoc[*JavaScript development lifecycle automation*] +
+  Tools for automating versioning, releases, and changelogs in JavaScript
+  projects.
+
+* xref:javascript-documentation-generators.adoc[*JavaScript documentation generators*] +
+  Tools for generating documentation from JavaScript source code and comments.
+
+* xref:javascript-dummy-and-fake-data-generation.adoc[*JavaScript dummy and fake data generation*] +
+  Libraries for generating fake or dummy data for testing and prototyping.
+
+* xref:javascript-hot-module-reloading-tools.adoc[*JavaScript hot module reloading tools*] +
+  Tools for reloading Node.js processes automatically as source files change.
+
+* xref:javascript-module-systems.adoc[*JavaScript module systems (legacy)*] +
+  Legacy JavaScript module systems and loaders, largely superseded by ES modules.
+
+* xref:javascript-package-managers.adoc[*JavaScript package managers*] +
+  Package managers for installing and managing JavaScript project dependencies.
+
+* xref:javascript-package-registries-and-hosting.adoc[*JavaScript package registries and hosting*] +
+  Registries and hosting services for publishing and distributing JavaScript
+  packages.
+
+* xref:javascript-runtime-version-managers.adoc[*JavaScript runtime version managers*] +
+  Tools for installing and switching between Node.js versions.
+
+* xref:javascript-runtime-process-managers.adoc[*JavaScript runtime process managers*] +
+  Process managers for keeping Node.js applications running in production.
+
+* xref:javascript-script-runners.adoc[*JavaScript script runners*] +
+  Tools for running npm package scripts and one-off packages from the command
+  line.
+
+* xref:javascript-static-analysis-and-linting.adoc[*JavaScript static analysis and linting*] +
+  Linters, formatters, and static analysis tools for JavaScript and TypeScript
+  code quality.
+
+* xref:javascript-testing-frameworks.adoc[*JavaScript testing frameworks*] +
+  Testing frameworks and test runners for JavaScript and TypeScript projects.
+
+* xref:javascript-workspace-management.adoc[*Workspace management (monorepos)*] +
+  Tools for managing monorepos and multi-package JavaScript workspaces.
+
+* xref:javascript-dependency-analysis.adoc[*JavaScript dependency analysis*] +
+  Tools for auditing, updating, and analyzing JavaScript project dependencies.
+
+* xref:javascript-file-watching-and-hot-reloading.adoc[*JavaScript file watching and hot reloading*] +
+  Tools for watching file changes and triggering hot reloads during development.

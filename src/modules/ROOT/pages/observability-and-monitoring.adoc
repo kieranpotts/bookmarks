@@ -1,0 +1,24 @@
+= Observability and monitoring
+
+Tools and platforms for monitoring, logging, and tracing systems, organized by
+category.
+
+* xref:stats-aggregation.adoc[*Stats aggregation*] +
+  Agents and libraries for aggregating and forwarding application metrics.
+
+* xref:monitoring.adoc[*Monitoring*] +
+  Application performance monitoring, system monitoring, and service status
+  dashboard tools.
+
+* xref:observability.adoc[*Observability*] +
+  General-purpose observability platforms for collecting, storing, and visualizing
+  metrics.
+
+* xref:tracing.adoc[*Tracing*] +
+  Tools and standards for distributed tracing across services.
+
+* xref:logging.adoc[*Logging*] +
+  Tools for collecting, processing, and shipping log data.
+
+* xref:log-and-metrics-data-analysis-tools.adoc[*Log and metrics data analysis tools*] +
+  Tools for exploring and visualizing indexed log and metrics data.

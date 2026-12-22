@@ -1,0 +1,6 @@
+= JavaScript file type detection
+
+Libraries for detecting file types and MIME types from file content in
+JavaScript.
+
+* https://github.com/sindresorhus/file-type[file-type]

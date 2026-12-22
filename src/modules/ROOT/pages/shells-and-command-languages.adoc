@@ -1,0 +1,16 @@
+= Shells and command languages
+
+Command shells and scripting languages for interacting with an operating system,
+organized by platform and type.
+
+* xref:unix-shells.adoc[*Unix shells*] +
+  Command-line shells that originate from, or are closely associated with, Unix.
+
+* xref:shell-tools.adoc[*Shell tools*] +
+  Tools for testing and statically analyzing shell scripts.
+
+* xref:cross-platform-shells.adoc[*Cross-platform shells*] +
+  Shells designed to run consistently across multiple operating systems.
+
+* xref:compile-to-shell-languages.adoc[*Compile-to-shell languages*] +
+  Languages that compile down to shell scripts.

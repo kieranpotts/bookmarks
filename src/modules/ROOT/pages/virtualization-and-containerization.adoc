@@ -1,0 +1,12 @@
+= Virtualization and containerization
+
+Virtualization and containerization tools, organized by category.
+
+* xref:container-systems.adoc[*Container systems*] +
+  Tools for building, running, and managing containers and container images.
+
+* xref:virtualization-systems.adoc[*Virtualization systems*] +
+  Hypervisors for running virtual machines.
+
+* xref:vm-and-container-image-libraries.adoc[*VM and container image libraries*] +
+  Libraries and registries for sourcing pre-built VM and container images.

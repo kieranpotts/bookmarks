@@ -1,0 +1,5 @@
+= Static-site generation CMSes
+
+CMSes dedicated to generating static sites, with no server-side runtime.
+
+* https://getpublii.com/[Publii]

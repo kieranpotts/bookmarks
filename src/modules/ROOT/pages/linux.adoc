@@ -1,0 +1,18 @@
+= Linux
+
+Linux distributions, tooling, and reference material, organized by category.
+
+* xref:linux-distributions.adoc[*Linux distributions*] +
+  Linux distributions.
+
+* xref:linux-package-managers.adoc[*Linux package managers*] +
+  Package managers used for installing and managing software on Linux.
+
+* xref:linux-package-repositories.adoc[*Linux package repositories*] +
+  Repositories for finding and browsing Linux packages across distributions.
+
+* xref:linux-system-and-service-managers.adoc[*Linux system and service managers*] +
+  Init systems and service managers used to manage processes on Linux.
+
+* xref:linux-reference.adoc[*Linux reference*] +
+  Documentation, news, and reference resources for Linux.

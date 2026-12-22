@@ -1,0 +1,80 @@
+= Web UI components
+
+UI component libraries and individual widgets, organized by category.
+
+* xref:component-libraries-and-design-systems.adoc[*Component libraries and design systems*] +
+  Directories and curated lists of component libraries and design systems.
+
+* xref:multi-platform-design-systems.adoc[*Multi-platform design systems*] +
+  Design systems and component libraries that target multiple frontend frameworks
+  or platforms.
+
+* xref:react-component-libraries.adoc[*React component libraries*] +
+  Component libraries and design systems built for React.
+
+* xref:standalone-react-components.adoc[*Standalone React components*] +
+  Individual React components, as opposed to full component libraries.
+
+* xref:vue-component-libraries.adoc[*Vue component libraries*] +
+  Component libraries and design systems built for Vue.
+
+* xref:standalone-vue-components.adoc[*Standalone Vue components*] +
+  Individual Vue components, as opposed to full component libraries.
+
+* xref:solidjs-component-libraries.adoc[*SolidJS component libraries*] +
+  Component libraries built for SolidJS.
+
+* xref:native-web-component-libraries.adoc[*Native web component libraries*] +
+  Component libraries built on native web components, usable with any framework or
+  none at all.
+
+* xref:static-html-progressive-js-component-libraries.adoc[*Static HTML + progressive JS component libraries*] +
+  Component libraries built with static HTML and progressively enhanced with
+  JavaScript, rather than requiring a full framework.
+
+* xref:tailwind-based-component-libraries.adoc[*Tailwind-based component libraries*] +
+  Component libraries built on top of Tailwind CSS.
+
+* xref:other-web-ui-component-libraries.adoc[*Other web UI component libraries*] +
+  Web UI component libraries that don't fit into the other, more specific
+  categories.
+
+* xref:calendar-components.adoc[*Calendar components*] +
+  Calendar widgets for displaying and selecting dates.
+
+* xref:file-uploaders.adoc[*File uploaders*] +
+  Standalone file upload components.
+
+* xref:date-and-time-pickers.adoc[*Date and time pickers*] +
+  Standalone date and time picker components.
+
+* xref:emoji-pickers.adoc[*Emoji pickers*] +
+  Standalone emoji picker components.
+
+* xref:tag-inputs.adoc[*Tag inputs*] +
+  Tag and token input components.
+
+* xref:rich-text-editors-and-code-editors.adoc[*Rich-text editors (RTEs) and code editors*] +
+  Rich-text editors and code editors for building writing and coding interfaces.
+
+* xref:photo-lightboxes-and-image-carousels.adoc[*Photo lightboxes and image carousels*] +
+  Lightbox and image carousel components for displaying photos.
+
+* xref:tables-and-structured-data-presentation.adoc[*Tables and structured data presentation*] +
+  Components for presenting tables and other structured data.
+
+* xref:ui-tours.adoc[*UI tours*] +
+  Components for building guided UI tours and onboarding walkthroughs.
+
+* xref:terminal-emulator-interfaces.adoc[*Terminal emulator interfaces*] +
+  Terminal emulator components for embedding a command-line interface in the
+  browser.
+
+* xref:icon-libraries.adoc[*Icon libraries*] +
+  Icon libraries and icon components for the web.
+
+* xref:svg-spinners-loading-icons-skeletons.adoc[*SVG spinners / loading icons / skeletons*] +
+  SVG-based loading spinners, icons, and skeleton screens.
+
+* xref:miscellaneous-web-ui-components.adoc[*Miscellaneous web UI components*] +
+  UI components that don't fit into the other categories.

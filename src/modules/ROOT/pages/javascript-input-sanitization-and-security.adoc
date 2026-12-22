@@ -1,0 +1,6 @@
+= JavaScript input sanitization and security
+
+Libraries for sanitizing untrusted input and mitigating security vulnerabilities
+such as XSS in JavaScript.
+
+* https://github.com/cure53/DOMPurify[DOMPurify]

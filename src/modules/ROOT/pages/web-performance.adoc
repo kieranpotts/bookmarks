@@ -1,0 +1,5 @@
+= Web performance
+
+Web performance metrics and resources, such as Core Web Vitals.
+
+* https://web.dev/articles/vitals[Web Vitals]

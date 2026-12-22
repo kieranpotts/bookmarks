@@ -1,0 +1,21 @@
+= Python
+
+Python, with links to language standards, alternative implementations, tools,
+vendors, and reference material.
+
+* xref:python-standards.adoc[*Python standards*] +
+  Python Enhancement Proposals (PEPs) and other Python style guides.
+
+* xref:python-implementations.adoc[*Python implementations*] +
+  Alternative implementations of Python, such as MicroPython for microcontrollers.
+
+* xref:python-tools.adoc[*Python tools*] +
+  Testing frameworks, package registries, editors, linters, and version managers
+  for Python.
+
+* xref:python-frameworks-and-libraries.adoc[*Python frameworks and libraries*] +
+  Python frameworks and libraries from third-party vendors, such as Django and
+  Pandas.
+
+* xref:python-reference.adoc[*Python reference*] +
+  Documentation and learning resources for Python.

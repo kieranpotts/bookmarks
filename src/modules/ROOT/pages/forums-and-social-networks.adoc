@@ -1,0 +1,6 @@
+= Forums and social networks
+
+Forums and community sites for developer discussion.
+
+* https://www.codeproject.com/[Code Project]
+* https://dev.to/[DEV.to]

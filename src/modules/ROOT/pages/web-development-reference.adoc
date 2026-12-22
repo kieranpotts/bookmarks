@@ -1,0 +1,32 @@
+= Web development reference
+
+General web platform reference documentation and resources, organized by topic.
+
+* https://developer.mozilla.org/en-US/[MDN Web Docs]
+* https://web.dev/[web.dev]
+
+* xref:web-accessibility.adoc[*Web accessibility*] +
+  Accessibility frameworks and practices for building accessible web experiences.
+
+* xref:web-architecture.adoc[*Web architecture*] +
+  Web application architecture patterns and approaches, such as progressive web
+  apps and the Jamstack.
+
+* xref:web-performance.adoc[*Web performance*] +
+  Web performance metrics and resources, such as Core Web Vitals.
+
+* xref:web-security.adoc[*Web security*] +
+  Web security reference resources, including vulnerability databases and
+  best-practice guides.
+
+* xref:web-development-books.adoc[*Web development books*] +
+  Books on front-end web development.
+
+* xref:web-development-courses.adoc[*Web development courses*] +
+  Online courses and learning platforms for web development.
+
+* xref:webzines.adoc[*Webzines*] +
+  Online publications about front-end web development.
+
+* xref:web-development-surveys.adoc[*Web development surveys*] +
+  Industry surveys on web development trends and tools.

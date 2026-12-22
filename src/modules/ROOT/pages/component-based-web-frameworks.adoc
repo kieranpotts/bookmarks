@@ -1,0 +1,46 @@
+= Component-based web frameworks
+
+Component-based JavaScript frameworks. The major frameworks each have their own
+page below; other, less common ones are listed directly.
+
+* https://qwik.dev/[Qwik]
+* https://www.solidjs.com/[SolidJS]
+* https://aurelia.io/[Aurelia]
+* https://github.com/grucloud/bau[Bau.js]
+* https://canjs.com/[CanJS]
+* https://www.choo.io/[Choo]
+* https://donejs.com/[DoneJS]
+* https://emberjs.com/[Ember]
+* https://enhance.dev/[Enhance]
+* https://framework7.io/[Framework7]
+* https://glimmerjs.com/[Glimmer]
+* https://github.com/jorgebucaran/hyperapp[Hyperapp]
+* https://ionicframework.com/[Ionic Framework]
+* https://mithril.js.org/[Mithril.js]
+* https://moonjs.org/[Moon]
+* https://redom.js.org/[RE:DOM]
+* https://riot.js.org/[Riot.js]
+* https://www.sencha.com/products/extjs/[Sencha Ext JS]
+* https://github.com/thesephist/torus[torus]
+* https://typescene.dev/[TypeScene]
+* https://zuixjs.org/pages/documentation/about/[zuix.js]
+
+* xref:angular.adoc[*Angular*] +
+  Angular, the TypeScript-based component framework from Google, and related
+  testing tools.
+
+* xref:react.adoc[*React*] +
+  React, the component-based UI library from Meta, and the surrounding ecosystem
+  of starter kits, tools, and resources.
+
+* xref:vue.adoc[*Vue*] +
+  Vue.js, the progressive JavaScript framework, and related starter kits, testing
+  tools, and IDE extensions.
+
+* xref:svelte.adoc[*Svelte*] +
+  Svelte, the compiler-based component framework, and related starter kits and
+  project generators.
+
+* xref:native-web-components.adoc[*Native web components*] +
+  Frameworks for building native web components on top of the Web Components
+  standards.

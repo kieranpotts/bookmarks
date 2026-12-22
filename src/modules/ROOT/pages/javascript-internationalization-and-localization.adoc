@@ -1,0 +1,5 @@
+= JavaScript internationalization and localization
+
+Libraries for internationalization and localization of JavaScript applications.
+
+* https://github.com/andreruffert/i18n-literally[i18n-literally]

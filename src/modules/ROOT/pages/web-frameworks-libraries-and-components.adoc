@@ -1,0 +1,15 @@
+= Web frameworks, libraries and components
+
+Software vendors and their products and tools, organized by category.
+
+* xref:web-applications.adoc[*Web applications*] +
+  Applications and software platforms, organized by category.
+
+* xref:web-frameworks.adoc[*Web frameworks*] +
+  Web application frameworks and related tooling, organized by category.
+
+* xref:web-ui-components.adoc[*Web UI components*] +
+  UI component libraries and individual widgets, organized by category.
+
+* xref:web-libraries.adoc[*Web libraries*] +
+  Libraries, frameworks, and tools, organized by category.

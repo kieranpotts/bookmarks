@@ -1,0 +1,6 @@
+= Photo lightboxes and image carousels
+
+Lightbox and image carousel components for displaying photos.
+
+* https://github.com/deoostfrees/Parvus[Parvus]
+

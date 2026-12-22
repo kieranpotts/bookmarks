@@ -1,0 +1,113 @@
+= Applications
+
+Software applications and services, organized by category.
+
+* xref:chatops-and-irc-clients.adoc[*ChatOps and IRC clients*] +
+  ChatOps platforms and IRC clients for team communication.
+
+* xref:email.adoc[*Email*] +
+  Email tools and services, organized by category.
+
+* xref:low-code-no-code-application-development.adoc[*Low-code/no-code application development*] +
+  Low-code and no-code platforms for building applications with minimal custom
+  code.
+
+* xref:task-workflow-automation.adoc[*Task/workflow automation*] +
+  Task and workflow automation platforms for connecting apps and automating
+  processes.
+
+* xref:artificial-intelligence.adoc[*Artificial intelligence (AI)*] +
+  Tools and services for building with and using AI, organized by category.
+
+* xref:bookmarks-and-web-clipping-applications.adoc[*Bookmarks and web clipping applications*] +
+  Applications for saving, organizing, and clipping links from the web.
+
+* xref:brainstorming-and-collaborative-planning.adoc[*Brainstorming and collaborative planning*] +
+  Tools for brainstorming, mind-mapping, and collaborative planning.
+
+* xref:coding-tests-for-tech-recruitment.adoc[*Coding tests for tech recruitment*] +
+  Platforms for running coding tests as part of technical recruitment.
+
+* xref:content-management-systems.adoc[*Content management systems (CMS)*] +
+  Content management systems (CMS), organized by category.
+
+* xref:customer-relationship-management.adoc[*Customer relationship management (CRM)*] +
+  Customer relationship management (CRM) systems for tracking contacts and sales
+  pipelines.
+
+* xref:disk-imaging-bootable-media-creation.adoc[*Disk imaging / bootable media creation*] +
+  Tools for disk imaging and creating bootable media.
+
+* xref:digital-asset-management.adoc[*Digital asset management*] +
+  Digital asset management (DAM) systems for storing and organizing media assets.
+
+* xref:e-book-readers-and-managers.adoc[*E-book readers and managers*] +
+  E-book readers and library managers.
+
+* xref:e-commerce-platforms.adoc[*E-commerce platforms*] +
+  E-commerce platforms for building online stores.
+
+* xref:file-storage-syncing-and-sharing.adoc[*File storage, syncing and sharing*] +
+  Applications for storing, syncing, sharing, and encrypting files.
+
+* xref:home-automation.adoc[*Home automation*] +
+  Home automation platforms.
+
+* xref:identity-verification-and-know-your-customer-services.adoc[*Identity verification (IDV) and know your customer (KYC) services*] +
+  Identity verification (IDV) and know your customer (KYC) services.
+
+* xref:image-optimization-compression.adoc[*Image optimization / compression*] +
+  Tools for optimizing and compressing images.
+
+* xref:internationalization-and-localization-translation.adoc[*Internationalization and localization / translation*] +
+  Tools for internationalization, localization, and translation.
+
+* xref:issue-trackers-and-project-management.adoc[*Issue trackers and project management*] +
+  Issue trackers and project management tools.
+
+* xref:learning-management-systems.adoc[*Learning management systems (LMS)*] +
+  Learning management systems (LMS) for delivering and tracking training.
+
+* xref:money-transfer.adoc[*Money transfer*] +
+  Services for transferring money and managing currency exchange.
+
+* xref:password-and-secrets-management-sharing.adoc[*Password and secrets management/sharing*] +
+  Password managers and secrets management/sharing tools.
+
+* xref:pdf-generation-and-editing.adoc[*PDF generation and editing*] +
+  Tools for generating, editing, and signing PDF documents.
+
+* xref:photo-and-video-management.adoc[*Photo and video management*] +
+  Applications for managing photo and video libraries.
+
+* xref:productivity-applications.adoc[*Productivity applications*] +
+  General-purpose productivity applications.
+
+* xref:voice-and-speech-tools.adoc[*Voice and speech tools*] +
+  Applications for working with text by voice, including voice-to-text dictation,
+  text-to-speech readers, and text-to-speech engines.
+
+* xref:recruitment-software-and-applicant-tracking-software.adoc[*Recruitment software and applicant tracking software (ATS)*] +
+  Recruitment software and applicant tracking systems (ATS) for managing hiring
+  pipelines.
+
+* xref:rss-feed-readers-and-news-aggregators.adoc[*RSS feed readers and news aggregators*] +
+  RSS feed readers and news aggregators.
+
+* xref:time-tracking.adoc[*Time tracking*] +
+  Time tracking applications.
+
+* xref:online-marketing-and-seo.adoc[*Online marketing and SEO*] +
+  Tools for online marketing and search engine optimization (SEO).
+
+* xref:service-desk-help-desk-and-itsm.adoc[*Service desk / help desk and ITSM*] +
+  Service desk and help desk software for IT service management (ITSM).
+
+* xref:ssh-clients.adoc[*SSH clients*] +
+  SSH client applications.
+
+* xref:wikis-and-knowledgebases.adoc[*Wikis and knowledgebases*] +
+  Wikis and knowledgebase platforms.
+
+* xref:writing-and-research.adoc[*Writing and research*] +
+  Applications for writing and research, organized by category.

@@ -1,0 +1,26 @@
+= JVM languages
+
+Languages that compile to and run on the Java Virtual Machine, including Java
+itself and its main alternatives.
+
+* xref:java.adoc[*Java*] +
+  Java, with links to JVMs and JDKs, tools, vendors, language specifications, and
+  reference material.
+
+* xref:kotlin.adoc[*Kotlin*] +
+  Kotlin, a statically typed language for the JVM that is also the preferred
+  language for Android development.
+
+* xref:scala.adoc[*Scala*] +
+  Scala, a statically typed language for the JVM that blends object-oriented and
+  functional programming.
+
+* xref:groovy.adoc[*Groovy*] +
+  Groovy, a dynamic language for the JVM with syntax close to Java's.
+
+* xref:clojure.adoc[*Clojure*] +
+  Clojure, a Lisp dialect that runs on the JVM.
+
+* xref:other-languages-implemented-in-jvms.adoc[*Other languages implemented in JVMs*] +
+  Implementations of other languages that run on the JVM, such as Python (Jython),
+  Ruby (JRuby), and JavaScript (Nashorn, Rhino).

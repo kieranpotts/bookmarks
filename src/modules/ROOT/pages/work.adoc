@@ -1,0 +1,27 @@
+= Work
+
+Career and work-related resources, organized by category.
+
+* xref:jobs.adoc[*Jobs*] +
+  Job boards and job-search resources, covering contract and freelance work,
+  remote roles, tech and startup positions, and salary data.
+
+* xref:interviewing.adoc[*Interviewing*] +
+  Resources for preparing for technical job interviews.
+
+* xref:contracting.adoc[*Contracting*] +
+  Resources for UK contracting, including umbrella companies and IR35 guidance.
+
+* xref:certification.adoc[*Certification*] +
+  Professional certifications, organized by domain, from broad foundational
+  qualifications to specialist accreditations.
+
+* xref:coworking.adoc[*Coworking*] +
+  Coworking space providers.
+
+* xref:startups.adoc[*Startups*] +
+  Startup incubators and venture capital resources.
+
+* xref:skills-frameworks.adoc[*Skills frameworks*] +
+  Frameworks that define the skills and competencies needed for digital and
+  technology roles.

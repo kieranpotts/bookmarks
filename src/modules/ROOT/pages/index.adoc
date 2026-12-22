@@ -1,42 +1,665 @@
 = Bookmarks
 
-A curated collection of links to tools, technologies, and resources, organized
-by category.
+A curated collection of links to tools, technologies, and resources.
 
-* xref:languages/index.adoc[*Languages*] +
-  Programming, scripting, markup, and other formal languages, organized by type.
+== Hubs
 
-* xref:standards/index.adoc[*Standards*] +
-  Technical standards, organized by category.
+The following pages are broad, umbrella categories. Each links out to a
+cluster of narrower, related pages. These are good starting points for
+browsing the rest of the bookmarks.
 
-* xref:platforms/index.adoc[*Platforms*] +
-  Operating systems, runtimes, and application platforms, organized by category.
+* xref:languages.adoc[*Languages*] +
+  Programming, scripting, markup, and other formal languages.
 
-* xref:infrastructure/index.adoc[*Infrastructure*] +
+* xref:standards.adoc[*Standards*] +
+  Technical standards.
+
+* xref:platforms.adoc[*Platforms*] +
+  Operating systems, runtimes, and application platforms.
+
+* xref:infrastructure.adoc[*Infrastructure*] +
   Cloud platforms, networking, data stores, and operational tooling for building
-  and running infrastructure, organized by category.
+  and running infrastructure.
 
-* xref:applications/index.adoc[*Applications*] +
-  Software applications and services, organized by category.
+* xref:applications.adoc[*Applications*] +
+  Software applications and services.
 
-* xref:services/index.adoc[*Services*] +
-  Third-party services and APIs for software projects, organized by category.
+* xref:services.adoc[*Services*] +
+  Third-party services and APIs for software projects.
 
-* xref:utilities/index.adoc[*Utilities*] +
-  Command-line tools and utilities, organized by category.
+* xref:utilities.adoc[*Utilities*] +
+  Command-line tools and utilities.
 
-* xref:tools/index.adoc[*Tools*] +
-  Software tools, apps, and online services, organized by category.
+* xref:tools.adoc[*Tools*] +
+  Software tools, apps, and online services.
 
-* xref:methods/index.adoc[*Methods*] +
+* xref:methods.adoc[*Methods*] +
   Approaches, principles, and frameworks for how software is designed, built,
-  and measured, organized by type.
+  and measured.
 
-* xref:assets/index.adoc[*Assets*] +
-  Fonts, icons, photos, video, and audio resources, organized by category.
+* xref:assets.adoc[*Assets*] +
+  Fonts, icons, photos, video, and audio resources.
 
-* xref:work/index.adoc[*Work*] +
-  Career and work-related resources, organized by category.
+* xref:work.adoc[*Work*] +
+  Career and work-related resources.
 
-* xref:media/index.adoc[*Media*] +
-  Publications, communities, and other sources of information, organized by type.
+* xref:media.adoc[*Media*] +
+  Publications, communities, and other sources of information.
+
+== All pages
+
+=== 0-9
+
+* xref:3d-modelling-and-animation.adoc[*3D modelling and animation*]
+
+=== A
+
+* xref:accessibility-tools.adoc[*Accessibility tools*]
+* xref:ai-agent-frameworks-and-sdks.adoc[*AI agent frameworks and SDKs*]
+* xref:ai-agent-skills-instructions-and-custom-prompts.adoc[*AI agent skills, instructions and custom prompts*]
+* xref:ai-agents.adoc[*AI agents*]
+* xref:ai-benchmarks-and-leaderboards.adoc[*AI benchmarks and leaderboards*]
+* xref:ai-evals-tools.adoc[*AI evals tools*]
+* xref:ai-front-ends.adoc[*AI front-ends*]
+* xref:ai-model-managers.adoc[*AI model managers*]
+* xref:ai-models.adoc[*AI models*]
+* xref:algorithms.adoc[*Algorithms*]
+* xref:all-in-one-devops-systems.adoc[*All-in-one DevOps systems*]
+* xref:analytical-databases.adoc[*Analytical databases*]
+* xref:android.adoc[*Android*]
+* xref:angular.adoc[*Angular*]
+* xref:animation-libraries.adoc[*Animation libraries*]
+* xref:animation-tools.adoc[*Animation tools*]
+* xref:application-usage-analytics.adoc[*Application usage analytics*]
+* xref:applications.adoc[*Applications*]
+* xref:architecture-and-design.adoc[*Architecture and design*]
+* xref:artifact-repositories.adoc[*Artifact repositories*]
+* xref:artificial-intelligence.adoc[*Artificial intelligence (AI)*]
+* xref:ascii-art-tools.adoc[*ASCII art tools*]
+* xref:assets.adoc[*Assets*]
+* xref:asynchronous-javascript.adoc[*Asynchronous JavaScript (promises)*]
+* xref:audio-and-music.adoc[*Audio and music*]
+* xref:avatar-services.adoc[*Avatar services*]
+
+=== B
+
+* xref:backend-as-a-service.adoc[*Backend-as-a-service (BaaS)*]
+* xref:bash.adoc[*Bash*]
+* xref:big-data-analytics-search-engines-logging-and-observability.adoc[*Big data analytics, search engines, logging and observability*]
+* xref:binary-serialization-formats.adoc[*Binary serialization formats*]
+* xref:blogging-and-personal-publishing-platforms.adoc[*Blogging and personal publishing platforms*]
+* xref:blogs.adoc[*Blogs*]
+* xref:bookmarks-and-web-clipping-applications.adoc[*Bookmarks and web clipping applications*]
+* xref:books.adoc[*Books*]
+* xref:bootcamps.adoc[*Bootcamps*]
+* xref:brainstorming-and-collaborative-planning.adoc[*Brainstorming and collaborative planning*]
+* xref:browser-and-device-testing.adoc[*Browser and device testing*]
+* xref:browser-automation-and-simulation.adoc[*Browser automation and simulation*]
+* xref:browser-data-storage.adoc[*Browser data storage*]
+* xref:browser-devtools.adoc[*Browser devtools*]
+* xref:browser-extension-api-abstractions-and-sdks.adoc[*Browser extension API abstractions and SDKs*]
+* xref:bsd.adoc[*BSD*]
+* xref:build-tools-and-task-runners.adoc[*Build tools and task runners (language-agnostic)*]
+
+=== C
+
+* xref:c-family-languages.adoc[*C family languages*]
+* xref:c-shell.adoc[*C shell (csh and tsch)*]
+* xref:calendar-components.adoc[*Calendar components*]
+* xref:canvas-and-svg-abstractions.adoc[*Canvas and SVG abstractions*]
+* xref:cdns-and-static-site-hosting.adoc[*CDNs and static site hosting*]
+* xref:cdns-for-open-source-web-assets.adoc[*CDNs for open source web assets*]
+* xref:certification.adoc[*Certification*]
+* xref:chatops-and-irc-clients.adoc[*ChatOps and IRC clients*]
+* xref:cheat-sheets.adoc[*Cheat sheets*]
+* xref:ci-cd-integrations.adoc[*CI/CD integrations (automation tools and services)*]
+* xref:ci-cd-systems.adoc[*CI/CD systems (automation servers)*]
+* xref:client-side-routing.adoc[*Client-side routing*]
+* xref:client-side-web-frameworks.adoc[*Client-side web frameworks*]
+* xref:clojure.adoc[*Clojure*]
+* xref:cloud-storage-and-data-backup-services.adoc[*Cloud storage and data backup services*]
+* xref:cluster-management.adoc[*Cluster management*]
+* xref:code-editors-ides-and-repls.adoc[*Code editors, IDEs and REPLs*]
+* xref:code-generators.adoc[*Code generators*]
+* xref:code-image-generators.adoc[*Code image generators*]
+* xref:code-katas.adoc[*Code katas*]
+* xref:code-repository-hosting.adoc[*Code repository hosting*]
+* xref:code-sandboxes-playgrounds-repls.adoc[*Code sandboxes/playgrounds/REPLs (language-agnostic)*]
+* xref:code-search.adoc[*Code search*]
+* xref:code-text-editors.adoc[*Code/text editors*]
+* xref:coding-tests-for-tech-recruitment.adoc[*Coding tests for tech recruitment*]
+* xref:color-scheme-and-gradient-generators.adoc[*Color scheme and gradient generators*]
+* xref:comics.adoc[*Comics*]
+* xref:command-line-password-managers.adoc[*Command-line password managers*]
+* xref:communication-protocols.adoc[*Communication protocols*]
+* xref:compile-to-shell-languages.adoc[*Compile-to-shell languages*]
+* xref:compiled-cross-platform-frameworks.adoc[*Compiled cross-platform frameworks*]
+* xref:complexity-metrics.adoc[*Complexity metrics*]
+* xref:component-based-web-frameworks.adoc[*Component-based web frameworks*]
+* xref:component-libraries-and-design-systems.adoc[*Component libraries and design systems*]
+* xref:computing-history-archives.adoc[*Computing history archives*]
+* xref:conferences-and-events.adoc[*Conferences and events*]
+* xref:configuration-file-formats.adoc[*Configuration file formats*]
+* xref:container-systems.adoc[*Container systems*]
+* xref:content-management-systems.adoc[*Content management systems (CMS)*]
+* xref:contracting.adoc[*Contracting*]
+* xref:courses.adoc[*Courses*]
+* xref:coworking.adoc[*Coworking*]
+* xref:cross-platform-application-development.adoc[*Cross-platform application development*]
+* xref:cross-platform-frameworks-on-managed-runtimes.adoc[*Cross-platform frameworks on managed runtimes*]
+* xref:cross-platform-shells.adoc[*Cross-platform shells*]
+* xref:css-color-manipulation.adoc[*CSS color manipulation*]
+* xref:css-in-js-libraries.adoc[*CSS-in-JS libraries*]
+* xref:css-libraries.adoc[*CSS libraries*]
+* xref:css-parsers-and-transformers.adoc[*CSS parsers and transformers*]
+* xref:css-resets-and-baseline-stylesheets.adoc[*CSS resets and baseline stylesheets*]
+* xref:css-themes.adoc[*CSS themes*]
+* xref:css-utility-class-libraries.adoc[*CSS utility class libraries*]
+* xref:customer-relationship-management.adoc[*Customer relationship management (CRM)*]
+
+=== D
+
+* xref:data-centric-programming-languages.adoc[*Data-centric programming languages*]
+* xref:data-interchange-formats.adoc[*Data interchange formats*]
+* xref:data-lakes.adoc[*Data lakes (unstructured)*]
+* xref:data-serialization-systems.adoc[*Data serialization systems*]
+* xref:data-structures.adoc[*Data structures*]
+* xref:data-visualization-libraries.adoc[*Data visualization libraries*]
+* xref:data-warehouses.adoc[*Data warehouses (structured)*]
+* xref:database-administration.adoc[*Database administration*]
+* xref:database-cms-web-front-ends.adoc[*Database CMS + web front-ends*]
+* xref:database-migration-tools.adoc[*Database migration tools*]
+* xref:databases-and-caching-systems.adoc[*Databases and caching systems*]
+* xref:date-and-time-pickers.adoc[*Date and time pickers*]
+* xref:design-patterns.adoc[*Design patterns*]
+* xref:desktop-ides-and-code-editors.adoc[*Desktop IDEs and code editors (language-agnostic)*]
+* xref:development-environments-and-stacks.adoc[*Development environments and stacks*]
+* xref:devops-lifecycle-systems.adoc[*DevOps lifecycle systems*]
+* xref:diagram-generation.adoc[*Diagram generation (including diagrams-as-code)*]
+* xref:diagramming-tools.adoc[*Diagramming tools*]
+* xref:diffing-and-merging-tools.adoc[*Diffing and merging tools*]
+* xref:digital-asset-management.adoc[*Digital asset management*]
+* xref:disk-imaging-bootable-media-creation.adoc[*Disk imaging / bootable media creation*]
+* xref:distributed-data-processing-engines.adoc[*Distributed data processing engines*]
+* xref:distributed-databases.adoc[*Distributed databases*]
+* xref:distributed-file-systems.adoc[*Distributed file systems*]
+* xref:dns-cdns-and-reverse-proxies.adoc[*DNS, CDNs and reverse proxies*]
+* xref:dns-hosting-services.adoc[*DNS hosting services*]
+* xref:dns-lookup.adoc[*DNS lookup*]
+* xref:dns-registrars-and-marketplaces.adoc[*DNS registrars and marketplaces*]
+* xref:dns-tools.adoc[*DNS tools*]
+* xref:document-conversion-tools.adoc[*Document conversion tools*]
+* xref:document-oriented-databases.adoc[*Document-oriented (NoSQL) databases*]
+* xref:dom-abstractions.adoc[*DOM abstractions*]
+* xref:domain-name-generators.adoc[*Domain name generators*]
+* xref:domain-name-valuation.adoc[*Domain name valuation*]
+* xref:domain-specific-scripting-languages.adoc[*Domain-specific scripting languages*]
+* xref:dual-serialization-formats.adoc[*Dual (text + binary) serialization formats*]
+
+=== E
+
+* xref:e-book-readers-and-managers.adoc[*E-book readers and managers*]
+* xref:e-commerce-platforms.adoc[*E-commerce platforms*]
+* xref:ecmascript-languages.adoc[*ECMAScript languages*]
+* xref:email.adoc[*Email*]
+* xref:email-capture.adoc[*Email capture*]
+* xref:email-design-frameworks.adoc[*Email design frameworks*]
+* xref:email-marketing-and-newsletters.adoc[*Email marketing and newsletters*]
+* xref:emoji-pickers.adoc[*Emoji pickers*]
+* xref:event-driven-systems.adoc[*Event-driven systems*]
+* xref:event-gateways-and-webhook-services.adoc[*Event gateways and webhook services*]
+* xref:expired-domains-and-backorders.adoc[*Expired domains and backorders*]
+* xref:express.adoc[*Express*]
+
+=== F
+
+* xref:fastify.adoc[*Fastify*]
+* xref:favicon-manipulation.adoc[*Favicon manipulation*]
+* xref:feature-flag-management.adoc[*Feature flag management*]
+* xref:file-archival-and-compression.adoc[*File archival and compression*]
+* xref:file-storage-syncing-and-sharing.adoc[*File storage, syncing and sharing (including encryption)*]
+* xref:file-transfer-utilities.adoc[*File transfer utilities*]
+* xref:file-uploaders.adoc[*File uploaders*]
+* xref:fish-shell.adoc[*Fish shell*]
+* xref:flat-file-and-git-based-cmses.adoc[*Flat-file and Git-based CMSes*]
+* xref:fonts-and-type-foundries.adoc[*Fonts and type foundries*]
+* xref:form-hosting-and-capture.adoc[*Form hosting and capture*]
+* xref:form-validation.adoc[*Form validation*]
+* xref:forums-and-social-networks.adoc[*Forums and social networks*]
+* xref:frontend-starter-kits.adoc[*Frontend starter kits (framework agnostic)*]
+* xref:full-stack-web-frameworks.adoc[*Full-stack web frameworks*]
+* xref:function-as-a-service.adoc[*Function-as-a-service (aka. serverless)*]
+
+=== G
+
+* xref:gis-databases.adoc[*GIS databases*]
+* xref:git.adoc[*Git*]
+* xref:go.adoc[*Go (aka Golang)*]
+* xref:graph-databases.adoc[*Graph databases*]
+* xref:graphic-design-tools.adoc[*Graphic design tools*]
+* xref:graphql-clients.adoc[*GraphQL clients*]
+* xref:groovy.adoc[*Groovy*]
+
+=== H
+
+* xref:headless-cmses.adoc[*Headless CMSes*]
+* xref:home-automation.adoc[*Home automation*]
+* xref:html.adoc[*HTML*]
+* xref:html-based-web-frameworks.adoc[*HTML-based web frameworks*]
+* xref:hybrid-web-apps.adoc[*Hybrid web apps (ie using native Web Views)*]
+
+=== I
+
+* xref:iac-cloud-automation-and-orchestration.adoc[*IaC, cloud automation and orchestration*]
+* xref:icon-libraries.adoc[*Icon libraries*]
+* xref:icons-and-illustrations.adoc[*Icons and illustrations*]
+* xref:ide-plugins.adoc[*IDE plugins*]
+* xref:identity-verification-and-know-your-customer-services.adoc[*Identity verification (IDV) and know your customer (KYC) services*]
+* xref:image-and-multimedia-processing.adoc[*Image and multimedia processing*]
+* xref:image-compression-and-optimization.adoc[*Image compression and optimization*]
+* xref:image-optimization-compression.adoc[*Image optimization / compression*]
+* xref:infrastructure.adoc[*Infrastructure*]
+* xref:infrastructure-as-code.adoc[*Infrastructure as code (IaC)*]
+* xref:infrastructure-testing.adoc[*Infrastructure testing*]
+* xref:input-masks-and-validation.adoc[*Input masks and validation*]
+* xref:interface-definition-languages.adoc[*Interface definition languages*]
+* xref:internationalization-and-localization-translation.adoc[*Internationalization and localization / translation*]
+* xref:interviewing.adoc[*Interviewing*]
+* xref:issue-trackers-and-project-management.adoc[*Issue trackers and project management*]
+
+=== J
+
+* xref:java.adoc[*Java*]
+* xref:java-annotation-libraries.adoc[*Java annotation libraries*]
+* xref:java-build-automation-and-dependency-management.adoc[*Java build automation and dependency management*]
+* xref:java-frameworks.adoc[*Java frameworks*]
+* xref:java-frameworks-and-libraries.adoc[*Java frameworks and libraries*]
+* xref:java-language-specifications.adoc[*Java language specifications*]
+* xref:java-libraries.adoc[*Java libraries*]
+* xref:java-package-registries.adoc[*Java package registries*]
+* xref:java-project-skeletons-starter-kits-and-generators.adoc[*Java project skeletons, starter kits and generators*]
+* xref:java-reference.adoc[*Java reference*]
+* xref:java-testing-frameworks-and-mocking-libraries.adoc[*Java testing frameworks and mocking libraries*]
+* xref:java-tools.adoc[*Java tools*]
+* xref:java-version-managers.adoc[*Java version managers*]
+* xref:javascript-authentication-libraries.adoc[*JavaScript authentication libraries*]
+* xref:javascript-authorization-libraries.adoc[*JavaScript authorization libraries*]
+* xref:javascript-benchmarking-and-runtime-analysis.adoc[*JavaScript benchmarking and runtime analysis*]
+* xref:javascript-browser-automation-and-web-scraping.adoc[*JavaScript browser automation and web scraping*]
+* xref:javascript-build-tools-and-task-runners.adoc[*JavaScript build tools and task runners*]
+* xref:javascript-cli-frameworks.adoc[*JavaScript CLI frameworks*]
+* xref:javascript-code-editors-and-ides.adoc[*JavaScript code editors and IDEs*]
+* xref:javascript-code-sandboxes-playgrounds-and-repls.adoc[*JavaScript code sandboxes, playgrounds and REPLs*]
+* xref:javascript-color-manipulation.adoc[*JavaScript color manipulation*]
+* xref:javascript-compilers-transpilers-and-parsers.adoc[*JavaScript compilers, transpilers and parsers*]
+* xref:javascript-configuration-and-env-loaders.adoc[*JavaScript configuration and env loaders*]
+* xref:javascript-cookie-libraries.adoc[*JavaScript cookie libraries*]
+* xref:javascript-cryptography-and-hashing.adoc[*JavaScript cryptography and hashing*]
+* xref:javascript-data-structures-entities-and-value-objects.adoc[*JavaScript data structures, entities and value objects*]
+* xref:javascript-database-and-storage-abstractions.adoc[*JavaScript database and storage abstractions*]
+* xref:javascript-database-drivers.adoc[*JavaScript database drivers*]
+* xref:javascript-datetime-libraries.adoc[*JavaScript datetime libraries*]
+* xref:javascript-dependency-analysis.adoc[*JavaScript dependency analysis*]
+* xref:javascript-dependency-injection-and-service-locators.adoc[*JavaScript dependency injection and service locators*]
+* xref:javascript-development-lifecycle-automation.adoc[*JavaScript development lifecycle automation*]
+* xref:javascript-dialects-and-compile-to-js-languages.adoc[*JavaScript dialects and compile-to-JS languages*]
+* xref:javascript-documentation-generators.adoc[*JavaScript documentation generators*]
+* xref:javascript-dom-implementations-and-fakes.adoc[*JavaScript DOM implementations and fakes*]
+* xref:javascript-dummy-and-fake-data-generation.adoc[*JavaScript dummy and fake data generation*]
+* xref:javascript-email-delivery.adoc[*JavaScript email delivery*]
+* xref:javascript-engines.adoc[*JavaScript engines*]
+* xref:javascript-event-emitters-and-pub-sub.adoc[*JavaScript event emitters and pub/sub*]
+* xref:javascript-feature-and-runtime-detection.adoc[*JavaScript feature and runtime detection*]
+* xref:javascript-file-archiving-and-compression.adoc[*JavaScript file archiving and compression*]
+* xref:javascript-file-type-detection.adoc[*JavaScript file type detection*]
+* xref:javascript-file-watching-and-hot-reloading.adoc[*JavaScript file watching and hot reloading*]
+* xref:javascript-form-and-file-upload-processing.adoc[*JavaScript form and file upload processing*]
+* xref:javascript-geospatial-analysis.adoc[*JavaScript geospatial analysis*]
+* xref:javascript-graphics-libraries.adoc[*JavaScript graphics libraries*]
+* xref:javascript-hot-module-reloading-libraries.adoc[*JavaScript hot module reloading libraries*]
+* xref:javascript-hot-module-reloading-tools.adoc[*JavaScript hot module reloading tools*]
+* xref:javascript-http-and-websocket-clients.adoc[*JavaScript HTTP and WebSocket clients*]
+* xref:javascript-http-and-websocket-servers.adoc[*JavaScript HTTP and WebSocket servers*]
+* xref:javascript-image-generation-and-processing.adoc[*JavaScript image generation and processing*]
+* xref:javascript-in-process-schedulers.adoc[*JavaScript in-process schedulers*]
+* xref:javascript-input-sanitization-and-security.adoc[*JavaScript input sanitization and security*]
+* xref:javascript-internationalization-and-localization.adoc[*JavaScript internationalization and localization*]
+* xref:javascript-json-schema-validation.adoc[*JavaScript JSON Schema validation*]
+* xref:javascript-jwt-libraries.adoc[*JavaScript JWT libraries*]
+* xref:javascript-language-specifications-and-proposals.adoc[*JavaScript language specifications and proposals*]
+* xref:javascript-libraries.adoc[*JavaScript libraries*]
+* xref:javascript-logging.adoc[*JavaScript logging*]
+* xref:javascript-machine-learning.adoc[*JavaScript machine learning*]
+* xref:javascript-middleware-systems.adoc[*JavaScript middleware systems*]
+* xref:javascript-module-systems.adoc[*JavaScript module systems (legacy)*]
+* xref:javascript-numbers-money-and-currency-libraries.adoc[*JavaScript numbers, money and currency libraries*]
+* xref:javascript-object-and-schema-validation.adoc[*JavaScript object and schema validation*]
+* xref:javascript-object-relational-mapping.adoc[*JavaScript object-relational mapping (ORM)*]
+* xref:javascript-organizations.adoc[*JavaScript organizations*]
+* xref:javascript-package-managers.adoc[*JavaScript package managers*]
+* xref:javascript-package-registries-and-hosting.adoc[*JavaScript package registries and hosting*]
+* xref:javascript-parallelism.adoc[*JavaScript parallelism (worker threads)*]
+* xref:javascript-parser-and-compiler-libraries.adoc[*JavaScript parser and compiler libraries*]
+* xref:javascript-pdf-generation.adoc[*JavaScript PDF generation*]
+* xref:javascript-polyfills-and-shims.adoc[*JavaScript polyfills and shims*]
+* xref:javascript-postgresql-clients.adoc[*JavaScript PostgreSQL clients*]
+* xref:javascript-qr-code-generation.adoc[*JavaScript QR code generation*]
+* xref:javascript-query-builders.adoc[*JavaScript query builders*]
+* xref:javascript-queue-data-structures.adoc[*JavaScript queue data structures*]
+* xref:javascript-random-value-uuid-and-secret-generation.adoc[*JavaScript random value, UUID and secret generation*]
+* xref:javascript-reactive-programming-libraries.adoc[*JavaScript reactive programming libraries*]
+* xref:javascript-redis-clients.adoc[*JavaScript Redis clients*]
+* xref:javascript-reference.adoc[*JavaScript reference*]
+* xref:javascript-runtime-process-managers.adoc[*JavaScript runtime process managers*]
+* xref:javascript-runtime-transpilers-and-module-loaders.adoc[*JavaScript runtime transpilers and module loaders*]
+* xref:javascript-runtime-version-managers.adoc[*JavaScript runtime version managers*]
+* xref:javascript-runtimes.adoc[*JavaScript runtimes*]
+* xref:javascript-screen-capture.adoc[*JavaScript screen capture*]
+* xref:javascript-script-runners.adoc[*JavaScript script runners*]
+* xref:javascript-server-sent-events.adoc[*JavaScript server-sent events (SSE)*]
+* xref:javascript-shell-scripting-and-execution.adoc[*JavaScript shell scripting and execution*]
+* xref:javascript-single-executables.adoc[*JavaScript single executables*]
+* xref:javascript-sqlite-clients.adoc[*JavaScript SQLite clients*]
+* xref:javascript-ssh-libraries.adoc[*JavaScript SSH libraries*]
+* xref:javascript-static-analysis-and-linting.adoc[*JavaScript static analysis and linting*]
+* xref:javascript-syntax-parsing-and-highlighting.adoc[*JavaScript syntax parsing and highlighting*]
+* xref:javascript-task-and-job-queues.adoc[*JavaScript task and job queues*]
+* xref:javascript-testing-frameworks.adoc[*JavaScript testing frameworks*]
+* xref:javascript-text-diffing-libraries.adoc[*JavaScript text diffing libraries*]
+* xref:javascript-tools.adoc[*JavaScript tools*]
+* xref:javascript-utility-and-functional-programming-libraries.adoc[*JavaScript utility and functional programming libraries*]
+* xref:javascript-validation-and-assertions.adoc[*JavaScript validation and assertions*]
+* xref:javascript-visual-diff-and-regression-testing.adoc[*JavaScript visual diff and regression testing*]
+* xref:javascript-workspace-management.adoc[*JavaScript workspace management (monorepos)*]
+* xref:jobs.adoc[*Jobs*]
+* xref:journals-and-research.adoc[*Journals and research*]
+* xref:json.adoc[*JSON*]
+* xref:jsx-implementations.adoc[*JSX implementations*]
+* xref:jvm-languages.adoc[*JVM languages*]
+* xref:jvms-and-jdks.adoc[*JVMs and JDKs*]
+
+=== K
+
+* xref:key-value-stores-and-in-memory-object-caches.adoc[*Key-value stores and in-memory object caches*]
+* xref:kornshell.adoc[*KornShell*]
+* xref:kotlin.adoc[*Kotlin*]
+
+=== L
+
+* xref:languages.adoc[*Languages*]
+* xref:learning-management-systems.adoc[*Learning management systems (LMS)*]
+* xref:lightweight-text-markup.adoc[*Lightweight text markup*]
+* xref:linux.adoc[*Linux*]
+* xref:linux-distributions.adoc[*Linux distributions*]
+* xref:linux-package-managers.adoc[*Linux package managers*]
+* xref:linux-package-repositories.adoc[*Linux package repositories*]
+* xref:linux-reference.adoc[*Linux reference*]
+* xref:linux-system-and-service-managers.adoc[*Linux system and service managers*]
+* xref:lisp-family-languages.adoc[*Lisp family languages*]
+* xref:live-chat-systems.adoc[*Live chat systems*]
+* xref:load-balancers-reverse-proxies-service-routing.adoc[*Load balancers, reverse proxies, service routing*]
+* xref:log-and-metrics-data-analysis-tools.adoc[*Log and metrics data analysis tools*]
+* xref:logging.adoc[*Logging*]
+* xref:logs-and-search-databases.adoc[*Logs and search databases*]
+* xref:low-code-no-code-application-development.adoc[*Low-code/no-code application development*]
+
+=== M
+
+* xref:machine-learning-platforms.adoc[*Machine learning platforms*]
+* xref:macos.adoc[*macOS*]
+* xref:magazines.adoc[*Magazines*]
+* xref:mail-servers.adoc[*Mail servers*]
+* xref:mailboxes.adoc[*Mailboxes*]
+* xref:mailing-list-systems.adoc[*Mailing list systems*]
+* xref:major-public-cloud-services.adoc[*Major public cloud services*]
+* xref:media.adoc[*Media*]
+* xref:meetups.adoc[*Meetups*]
+* xref:message-brokers.adoc[*Message brokers (aka. message queues)*]
+* xref:methods.adoc[*Methods*]
+* xref:micro-frontend-solutions.adoc[*Micro-frontend solutions*]
+* xref:miscellaneous-web-ui-components.adoc[*Miscellaneous web UI components*]
+* xref:mockups-and-prototyping.adoc[*Mockups and prototyping*]
+* xref:modelling-and-diagramming-tools.adoc[*Modelling and diagramming tools*]
+* xref:modelling-languages.adoc[*Modelling languages*]
+* xref:money-transfer.adoc[*Money transfer*]
+* xref:monitoring.adoc[*Monitoring*]
+* xref:multi-platform-design-systems.adoc[*Multi-platform design systems*]
+
+=== N
+
+* xref:native-web-component-libraries.adoc[*Native web component libraries*]
+* xref:native-web-components.adoc[*Native web components*]
+
+=== O
+
+* xref:observability.adoc[*Observability*]
+* xref:observability-and-monitoring.adoc[*Observability and monitoring*]
+* xref:online-cloud-development-environments.adoc[*Online/cloud development environments*]
+* xref:online-marketing-and-seo.adoc[*Online marketing and SEO*]
+* xref:open-source.adoc[*Open source*]
+* xref:operating-systems.adoc[*Operating systems*]
+* xref:operational-databases.adoc[*Operational databases*]
+* xref:other-css-libraries-and-tools.adoc[*Other CSS libraries and tools*]
+* xref:other-languages-implemented-in-jvms.adoc[*Other languages implemented in JVMs*]
+* xref:other-unix-shells.adoc[*Other Unix shells*]
+* xref:other-web-ui-component-libraries.adoc[*Other web UI component libraries*]
+* xref:other-web-ui-frameworks.adoc[*Other web UI frameworks*]
+
+=== P
+
+* xref:pagers.adoc[*Pagers*]
+* xref:password-and-secrets-management-sharing.adoc[*Password and secrets management/sharing*]
+* xref:payments-and-money-services.adoc[*Payments and money services*]
+* xref:pdf-generation-and-editing.adoc[*PDF generation and editing*]
+* xref:performance-and-load-testing.adoc[*Performance and load testing*]
+* xref:perl.adoc[*Perl*]
+* xref:photo-and-video-management.adoc[*Photo and video management*]
+* xref:photo-editing.adoc[*Photo editing*]
+* xref:photo-libraries-and-digital-asset-management.adoc[*Photo libraries and digital asset management*]
+* xref:photo-lightboxes-and-image-carousels.adoc[*Photo lightboxes and image carousels*]
+* xref:photos.adoc[*Photos*]
+* xref:php.adoc[*PHP*]
+* xref:platform-as-a-service.adoc[*Platform-as-a-service*]
+* xref:platforms.adoc[*Platforms*]
+* xref:podcasts.adoc[*Podcasts*]
+* xref:popup-element-management.adoc[*Popup element management*]
+* xref:posix-shell.adoc[*POSIX shell*]
+* xref:practices-and-techniques.adoc[*Practices and techniques*]
+* xref:pre-packaged-application-catalogs.adoc[*Pre-packaged application catalogs*]
+* xref:principles-and-manifestos.adoc[*Principles and manifestos*]
+* xref:private-cloud-solutions.adoc[*Private cloud solutions*]
+* xref:product-launches.adoc[*Product launches*]
+* xref:production-service-databases.adoc[*Production service databases*]
+* xref:productivity-applications.adoc[*Productivity applications*]
+* xref:productivity-measurement-frameworks.adoc[*Productivity measurement frameworks*]
+* xref:professional-bodies.adoc[*Professional bodies*]
+* xref:programming-and-scripting-languages.adoc[*Programming and scripting languages*]
+* xref:prompt-theme-engines.adoc[*Prompt theme engines (multi-shell)*]
+* xref:public-cloud-services.adoc[*Public cloud services*]
+* xref:push-notifications-services.adoc[*Push notifications services*]
+* xref:python.adoc[*Python*]
+* xref:python-frameworks-and-libraries.adoc[*Python frameworks and libraries*]
+* xref:python-implementations.adoc[*Python implementations*]
+* xref:python-reference.adoc[*Python reference*]
+* xref:python-standards.adoc[*Python standards*]
+* xref:python-tools.adoc[*Python tools*]
+
+=== Q
+
+* xref:qshell.adoc[*Qshell (qsh)*]
+* xref:query-languages.adoc[*Query languages*]
+
+=== R
+
+* xref:react.adoc[*React*]
+* xref:react-component-libraries.adoc[*React component libraries*]
+* xref:readme-integrations.adoc[*README integrations*]
+* xref:recruitment-software-and-applicant-tracking-software.adoc[*Recruitment software and applicant tracking software (ATS)*]
+* xref:refactoring.adoc[*Refactoring*]
+* xref:regex-engines.adoc[*Regex engines*]
+* xref:regex-tools.adoc[*Regex tools*]
+* xref:relational-databases.adoc[*Relational databases*]
+* xref:remote-access-and-secure-tunnels.adoc[*Remote access and secure tunnels*]
+* xref:reverse-proxies.adoc[*Reverse proxies*]
+* xref:rich-text-editors-and-code-editors.adoc[*Rich-text editors (RTEs) and code editors*]
+* xref:rss-feed-readers-and-news-aggregators.adoc[*RSS feed readers and news aggregators*]
+* xref:runtime-version-managers.adoc[*Runtime version managers (multi-platform)*]
+
+=== S
+
+* xref:scala.adoc[*Scala*]
+* xref:schema-languages.adoc[*Schema languages*]
+* xref:search-engine-optimization.adoc[*Search engine optimization*]
+* xref:secondary-dns-services.adoc[*Secondary DNS (replication) services*]
+* xref:security-tools-and-data-breach-analysis.adoc[*Security tools and data breach analysis*]
+* xref:self-publishing.adoc[*Self-publishing*]
+* xref:serialization-languages.adoc[*Serialization languages*]
+* xref:server-sent-events-libraries.adoc[*Server-sent events (SSE) libraries*]
+* xref:server-side-web-frameworks.adoc[*Server-side web frameworks*]
+* xref:service-communication-protocols.adoc[*Service communication protocols*]
+* xref:service-desk-help-desk-and-itsm.adoc[*Service desk / help desk and ITSM*]
+* xref:service-mesh.adoc[*Service mesh*]
+* xref:service-mesh-and-service-discovery.adoc[*Service mesh and service discovery*]
+* xref:services.adoc[*Services*]
+* xref:sharing-and-screen-capture.adoc[*Sharing and screen capture*]
+* xref:shell-tools.adoc[*Shell tools*]
+* xref:shells-and-command-languages.adoc[*Shells and command languages*]
+* xref:skills-frameworks.adoc[*Skills frameworks*]
+* xref:social-news.adoc[*Social news*]
+* xref:solidjs-component-libraries.adoc[*SolidJS component libraries*]
+* xref:spelling-and-grammar-checkers.adoc[*Spelling and grammar checkers*]
+* xref:ssh-clients.adoc[*SSH clients*]
+* xref:ssh-ftp-clients.adoc[*SSH + FTP clients*]
+* xref:sso-user-authentication-and-authorization.adoc[*SSO, user authentication and authorization*]
+* xref:standalone-react-components.adoc[*Standalone React components*]
+* xref:standalone-vue-components.adoc[*Standalone Vue components*]
+* xref:standards.adoc[*Standards*]
+* xref:standards-for-messages-events-and-webhooks.adoc[*Standards for messages, events, and webhooks*]
+* xref:startups.adoc[*Startups*]
+* xref:state-management.adoc[*State management*]
+* xref:static-and-dynamic-application-security-testing.adoc[*Static and dynamic application security testing (SAST, DAST)*]
+* xref:static-html-progressive-js-component-libraries.adoc[*Static HTML + progressive JS component libraries*]
+* xref:static-site-generation-cmses.adoc[*Static-site generation CMSes*]
+* xref:static-site-generators.adoc[*Static-site generators (not component-based)*]
+* xref:static-site-hosting.adoc[*Static site hosting*]
+* xref:stats-aggregation.adoc[*Stats aggregation*]
+* xref:structured-data-parsers.adoc[*Structured data parsers*]
+* xref:style-sheet-languages.adoc[*Style sheet languages*]
+* xref:surveys-and-research.adoc[*Surveys and research*]
+* xref:svelte.adoc[*Svelte*]
+* xref:svg-spinners-loading-icons-skeletons.adoc[*SVG spinners / loading icons / skeletons*]
+
+=== T
+
+* xref:tables-and-structured-data-presentation.adoc[*Tables and structured data presentation*]
+* xref:tag-inputs.adoc[*Tag inputs*]
+* xref:tailwind-based-component-libraries.adoc[*Tailwind-based component libraries*]
+* xref:tailwind-css.adoc[*Tailwind CSS*]
+* xref:tailwind-tools.adoc[*Tailwind tools*]
+* xref:task-queues.adoc[*Task queues (aka. job queues)*]
+* xref:task-workflow-automation.adoc[*Task/workflow automation*]
+* xref:tcl.adoc[*Tcl ("tickle")*]
+* xref:technical-documentation.adoc[*Technical documentation*]
+* xref:template-engines.adoc[*Template engines (client-side + server-side)*]
+* xref:temporary-email-addresses.adoc[*Temporary email addresses*]
+* xref:terminal-emulator-interfaces.adoc[*Terminal emulator interfaces*]
+* xref:terminal-multiplexers.adoc[*Terminal multiplexers*]
+* xref:terminals-and-terminal-emulators.adoc[*Terminals and terminal emulators*]
+* xref:test-driven-development.adoc[*Test-driven development*]
+* xref:testing-tools.adoc[*Testing tools*]
+* xref:text-editors.adoc[*Text editors (CLI)*]
+* xref:text-encoding-systems.adoc[*Text encoding systems*]
+* xref:text-markup-languages.adoc[*Text markup languages*]
+* xref:text-messaging-services.adoc[*Text messaging (SMS) services*]
+* xref:text-processing.adoc[*Text processing*]
+* xref:text-serialization-formats.adoc[*Text serialization formats*]
+* xref:text-to-diagram-diagrams-as-code.adoc[*Text-to-diagram / diagrams-as-code*]
+* xref:the-web-platform.adoc[*The web platform*]
+* xref:time-series-databases.adoc[*Time series databases*]
+* xref:time-tracking.adoc[*Time tracking*]
+* xref:tls-ssl-certificate-authorities.adoc[*TLS/SSL certificate authorities*]
+* xref:tools.adoc[*Tools*]
+* xref:tracing.adoc[*Tracing*]
+* xref:transactional-email.adoc[*Transactional email*]
+* xref:translation-management-systems.adoc[*Translation management systems*]
+* xref:trends-and-surveys.adoc[*Trends and surveys*]
+* xref:two-factor-authentication.adoc[*Two-factor authentication*]
+* xref:typesetting-systems-and-heavyweight-markup.adoc[*Typesetting systems and heavyweight markup*]
+* xref:typography-tools-and-font-design.adoc[*Typography tools and font design*]
+
+=== U
+
+* xref:ui-tours.adoc[*UI tours*]
+* xref:unix.adoc[*Unix*]
+* xref:unix-shells.adoc[*Unix shells*]
+* xref:user-groups.adoc[*User groups*]
+* xref:utilities.adoc[*Utilities*]
+
+=== V
+
+* xref:validation-and-verification-services.adoc[*Validation and verification services*]
+* xref:vcs-clients.adoc[*VCS clients*]
+* xref:vector-graphics-editors.adoc[*Vector graphics editors*]
+* xref:version-control-methodologies.adoc[*Version control methodologies*]
+* xref:version-control-systems.adoc[*Version control systems (VCS)*]
+* xref:video.adoc[*Video*]
+* xref:virtualization-and-containerization.adoc[*Virtualization and containerization*]
+* xref:virtualization-systems.adoc[*Virtualization systems*]
+* xref:visual-cmses.adoc[*Visual CMSes*]
+* xref:visual-modeling-tools.adoc[*Visual modeling tools*]
+* xref:visual-programming-languages-and-tools.adoc[*Visual programming languages and tools*]
+* xref:vm-and-container-image-libraries.adoc[*VM and container image libraries*]
+* xref:voice-and-speech-tools.adoc[*Voice and speech tools*]
+* xref:vpns.adoc[*VPNs*]
+* xref:vps-dedicated-and-managed-hosting.adoc[*VPS, dedicated, and managed hosting*]
+* xref:vue.adoc[*Vue*]
+* xref:vue-component-libraries.adoc[*Vue component libraries*]
+
+=== W
+
+* xref:ways-of-working-frameworks.adoc[*Ways of working frameworks*]
+* xref:web-accessibility.adoc[*Web accessibility*]
+* xref:web-app-reverse-engineering.adoc[*Web app reverse engineering*]
+* xref:web-application-testing-tools.adoc[*Web application testing tools*]
+* xref:web-applications.adoc[*Web applications*]
+* xref:web-architecture.adoc[*Web architecture*]
+* xref:web-audio-video-and-image-processing.adoc[*Web audio, video and image processing*]
+* xref:web-browsers.adoc[*Web browsers*]
+* xref:web-build-tools-bundlers-and-dev-servers.adoc[*Web build tools, bundlers and dev servers*]
+* xref:web-code-editors-ides-and-repls.adoc[*Web code editors, IDEs and REPLs*]
+* xref:web-code-generators.adoc[*Web code generators*]
+* xref:web-component-abstractions-and-compilers.adoc[*Web component abstractions and compilers*]
+* xref:web-component-wrappers.adoc[*Web component wrappers (for Vue, React... Components)*]
+* xref:web-data-fetching-libraries.adoc[*Web data fetching libraries*]
+* xref:web-development-books.adoc[*Web development books*]
+* xref:web-development-courses.adoc[*Web development courses*]
+* xref:web-development-reference.adoc[*Web development reference*]
+* xref:web-development-surveys.adoc[*Web development surveys*]
+* xref:web-development-tools.adoc[*Web development tools*]
+* xref:web-frameworks.adoc[*Web frameworks*]
+* xref:web-frameworks-libraries-and-components.adoc[*Web frameworks, libraries and components*]
+* xref:web-game-engines-vr-and-ar.adoc[*Web game engines, VR and AR*]
+* xref:web-http-clients.adoc[*Web/HTTP clients*]
+* xref:web-http-servers.adoc[*Web/HTTP servers*]
+* xref:web-libraries.adoc[*Web libraries*]
+* xref:web-meta-frameworks.adoc[*Web meta-frameworks*]
+* xref:web-performance.adoc[*Web performance*]
+* xref:web-polyfills.adoc[*Web polyfills*]
+* xref:web-security.adoc[*Web security*]
+* xref:web-standards.adoc[*Web standards*]
+* xref:web-ui-components.adoc[*Web UI components*]
+* xref:web-ui-ux-design-tools.adoc[*Web UI/UX design tools*]
+* xref:webzines.adoc[*Webzines*]
+* xref:wikis-and-bodies-of-knowledge.adoc[*Wikis and bodies of knowledge*]
+* xref:wikis-and-knowledgebases.adoc[*Wikis and knowledgebases*]
+* xref:windows.adoc[*Windows*]
+* xref:work.adoc[*Work*]
+* xref:writing-and-research.adoc[*Writing and research*]
+
+=== Y
+
+* xref:yaml.adoc[*YAML*]
+
+=== Z
+
+* xref:z-shell.adoc[*Z shell (Zsh)*]

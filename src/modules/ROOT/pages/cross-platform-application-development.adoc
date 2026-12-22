@@ -1,0 +1,16 @@
+= Cross-platform application development
+
+Frameworks and tools for building applications that run on multiple platforms
+from a single codebase, organized by how they execute.
+
+* xref:compiled-cross-platform-frameworks.adoc[*Compiled cross-platform frameworks*] +
+  Cross-platform frameworks that compile applications down to native code for each
+  target platform.
+
+* xref:cross-platform-frameworks-on-managed-runtimes.adoc[*Cross-platform frameworks on managed runtimes*] +
+  Cross-platform frameworks that run applications inside a managed runtime or
+  virtual machine rather than compiling straight to native code.
+
+* xref:hybrid-web-apps.adoc[*Hybrid web apps (ie. using native Web Views)*] +
+  Frameworks for building cross-platform apps as web content wrapped in a native
+  Web View.

@@ -1,0 +1,15 @@
+= Modelling and diagramming tools
+
+Tools for modelling systems and drawing diagrams, organized by category.
+
+* https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool[Microsoft Threat Modeling Tool]
+
+* xref:diagramming-tools.adoc[*Diagramming tools*] +
+  Tools for creating flowcharts, diagrams, and technical drawings.
+
+* xref:visual-modeling-tools.adoc[*Visual modeling tools*] +
+  Tools for visually modelling systems, architectures, and infrastructure.
+
+* xref:text-to-diagram-diagrams-as-code.adoc[*Text-to-diagram / diagrams-as-code*] +
+  Tools and formats for describing diagrams as text and rendering them as code,
+  rather than drawing them by hand.

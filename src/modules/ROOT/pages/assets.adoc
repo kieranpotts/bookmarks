@@ -1,0 +1,19 @@
+= Assets
+
+Fonts, icons, photos, video, and audio resources, organized by category.
+
+* xref:fonts-and-type-foundries.adoc[*Fonts and type foundries*] +
+  Type foundries, font marketplaces, and free font sources, including a dedicated
+  list of programming and terminal fonts.
+
+* xref:icons-and-illustrations.adoc[*Icons and illustrations*] +
+  Icon and illustration libraries for UI design and general graphic work.
+
+* xref:photos.adoc[*Photos*] +
+  Stock photo sources, split between free and commercial licensing.
+
+* xref:video.adoc[*Video*] +
+  Stock video marketplaces for footage and motion assets.
+
+* xref:audio-and-music.adoc[*Audio and music*] +
+  Stock audio and music marketplaces for sound effects and background music.

@@ -1,0 +1,111 @@
+= Web libraries
+
+Libraries, frameworks, and tools, organized by category.
+
+* xref:animation-libraries.adoc[*Animation libraries*] +
+  JavaScript libraries for animating values, tweening, and easing over time.
+
+* xref:web-audio-video-and-image-processing.adoc[*Web audio, video and image processing*] +
+  Libraries for processing, converting, and manipulating audio, video, and image
+  files.
+
+* xref:browser-extension-api-abstractions-and-sdks.adoc[*Browser extension API abstractions and sdks*] +
+  Libraries and starter kits for building browser extensions across Chrome,
+  Firefox, and other browsers.
+
+* xref:canvas-and-svg-abstractions.adoc[*Canvas and SVG abstractions*] +
+  Libraries that simplify working with the Canvas and SVG APIs for drawing and
+  graphics.
+
+* xref:css-libraries.adoc[*CSS libraries*] +
+  CSS frameworks and libraries.
+
+* xref:css-themes.adoc[*CSS themes*] +
+  Pre-built CSS themes and design systems for styling projects.
+
+* xref:css-utility-class-libraries.adoc[*CSS utility class libraries*] +
+  Utility-class and atomic CSS frameworks, plus a few full component and design
+  systems.
+
+* xref:tailwind-css.adoc[*Tailwind CSS*] +
+  Tailwind CSS, the utility-first CSS framework.
+
+* xref:tailwind-tools.adoc[*Tailwind tools*] +
+  Tools that complement Tailwind CSS, such as fluid typography and color scale
+  generators.
+
+* xref:css-in-js-libraries.adoc[*CSS-in-JS libraries*] +
+  Libraries for writing CSS directly in JavaScript or JSX, usually with
+  zero-runtime or near-zero-runtime output.
+
+* xref:css-resets-and-baseline-stylesheets.adoc[*CSS resets and baseline stylesheets*] +
+  CSS resets and baseline stylesheets for normalizing browser default styles.
+
+* xref:css-color-manipulation.adoc[*CSS color manipulation*] +
+  Libraries for parsing, converting, and manipulating CSS colors in JavaScript.
+
+* xref:other-css-libraries-and-tools.adoc[*Other CSS libraries and tools*] +
+  CSS libraries and tools that don't fit into the other categories.
+
+* xref:web-data-fetching-libraries.adoc[*Web data fetching libraries*] +
+  Libraries for fetching, caching, and synchronizing remote data in JavaScript
+  applications.
+
+* xref:graphql-clients.adoc[*GraphQL clients*] +
+  Tools and clients for working with GraphQL APIs.
+
+* xref:dom-abstractions.adoc[*DOM abstractions*] +
+  Libraries that abstract or simplify direct DOM manipulation, including virtual
+  DOM implementations.
+
+* xref:browser-data-storage.adoc[*Browser data storage*] +
+  Libraries for storing and querying data locally in the browser.
+
+* xref:data-visualization-libraries.adoc[*Data visualization libraries*] +
+  Libraries and tools for visualizing data, including several built on D3.
+
+* xref:diagram-generation.adoc[*Diagram generation*] +
+  Tools for generating diagrams programmatically, including diagrams-as-code
+  approaches.
+
+* xref:favicon-manipulation.adoc[*Favicon manipulation*] +
+  Libraries for dynamically updating the favicon, e.g. to show badges or
+  notifications.
+
+* xref:form-validation.adoc[*Form validation*] +
+  Libraries for validating HTML form input on the client side.
+
+* xref:input-masks-and-validation.adoc[*Input masks and validation*] +
+  Libraries for masking and validating text input in form fields.
+
+* xref:micro-frontend-solutions.adoc[*Micro-frontend solutions*] +
+  Frameworks and tools for composing micro-frontends from independently deployed
+  applications.
+
+* xref:popup-element-management.adoc[*Popup element management*] +
+  Libraries for positioning tooltips, popovers, and other floating UI elements.
+
+* xref:client-side-routing.adoc[*Client-side routing*] +
+  Client-side routing libraries for single-page applications.
+
+* xref:server-sent-events-libraries.adoc[*Server-sent events (SSE) libraries*] +
+  Libraries for working with Server-Sent Events (SSE) in JavaScript.
+
+* xref:state-management.adoc[*State management*] +
+  Libraries for managing application state, including the Redux, Vuex, and Pinia
+  ecosystems.
+
+* xref:template-engines.adoc[*Template engines*] +
+  Client-side and server-side templating engines for generating HTML.
+
+* xref:web-component-abstractions-and-compilers.adoc[*Web component abstractions and compilers*] +
+  Libraries and compilers for building native web components with less
+  boilerplate.
+
+* xref:web-component-wrappers.adoc[*Web component wrappers*] +
+  Libraries for wrapping web components so they integrate cleanly with frameworks
+  like Vue and React.
+
+* xref:web-polyfills.adoc[*Web polyfills*] +
+  Polyfills and shims for adding missing or newer JavaScript and browser features
+  to older environments.

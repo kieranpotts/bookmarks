@@ -1,0 +1,18 @@
+= Java tools
+
+Tools for building, testing, and managing Java projects.
+
+* xref:java-build-automation-and-dependency-management.adoc[*Java build automation and dependency management*] +
+  Build tools and dependency managers for Java projects, such as Maven and Gradle.
+
+* xref:java-package-registries.adoc[*Java package registries*] +
+  Registries for publishing and discovering Java packages.
+
+* xref:java-version-managers.adoc[*Java version managers*] +
+  Tools for installing and switching between Java versions.
+
+* xref:java-testing-frameworks-and-mocking-libraries.adoc[*Java testing frameworks and mocking libraries*] +
+  Testing frameworks and mocking libraries for Java.
+
+* xref:java-annotation-libraries.adoc[*Java annotation libraries*] +
+  Libraries that use Java annotations to cut down on boilerplate code.
