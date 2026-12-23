@@ -2,7 +2,11 @@
 
 Key-value stores and in-memory caches for fast reads and writes.
 
+* https://www.amazon.science/publications/dynamo-amazons-highly-available-key-value-store[Amazon Dynamo (2007 paper)]
+* https://etcd.io/[etcd]
 * https://redis.io/[Redis]
+* https://riak.com/[Riak]
+* https://valkey.io/[Valkey]
 * https://www.singlestore.com/[SingleStore (formerly MemSQL)]
 * https://github.com/techfort/LokiJS[LokiJS]
 * https://memcached.org/[Memcached]
