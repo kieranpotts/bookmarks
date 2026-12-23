@@ -2,9 +2,12 @@
 
 NoSQL databases that store data as flexible, schema-less documents.
 
+* https://azure.microsoft.com/en-us/products/cosmos-db[Azure Cosmos DB]
 * https://cassandra.apache.org/_/index.html[Cassandra]
 * https://aws.amazon.com/dynamodb/[Amazon DynamoDB]
+* https://firebase.google.com/docs/firestore[Cloud Firestore]
 * https://couchdb.apache.org/[CouchDB]
+* https://github.com/fauna/faunadb[Fauna]
 
 == Mongodb
 
