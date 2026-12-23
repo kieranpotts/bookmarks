@@ -2,4 +2,5 @@
 
 Tools for service discovery and mesh networking between services.
 
+* https://zookeeper.apache.org/[Apache ZooKeeper]
 * https://www.consul.io/[Consul]
