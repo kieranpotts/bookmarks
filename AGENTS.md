@@ -76,6 +76,6 @@ Claude Code.
 The following technical standards (TS) govern this project. Fetch and ingest
 the relevant standards as-and-when required for the task at hand.
 
-- [**TS-9: Version Control**](https://kieranpotts.com/standards/009)
-- [**TS-28: AsciiDoc**](https://kieranpotts.com/standards/028)
-- [**TS-61: AI Tools**](https://kieranpotts.com/standards/061)
+- [**TS-9: Version Control**](https://kieranpotts.com/standards/009/AGENTS.md)
+- [**TS-28: AsciiDoc**](https://kieranpotts.com/standards/028/AGENTS.md)
+- [**TS-61: AI Tools**](https://kieranpotts.com/standards/061/AGENTS.md)
