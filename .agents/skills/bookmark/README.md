@@ -6,13 +6,6 @@ Given a URL, the agent fetches the page, works out what the resource is,
 browses the hub pages in `src/modules/ROOT/pages/` to find the best-fit page,
 and inserts an AsciiDoc bullet into that page.
 
-The agent updates `src/modules/ROOT/nav.adoc` and the A–Z listing in
-`src/modules/ROOT/pages/index.adoc` only in the rarer case that it had to
-create a new category page.
-
-The change is left in the working tree. The agent is expressly instructed not
-to commit it.
-
 ## Interactivity
 
 This skill is interactive and not intended for away-from-keyboard use cases.
@@ -32,6 +25,16 @@ conversation.
 
 You can steer the placement by naming a category in the prompt, eg.
 "add https://example.com/ under Web/HTTP servers".
+
+## Outcomes
+
+One category page gains a new bullet linking to the resource. The agent updates
+`src/modules/ROOT/nav.adoc` and the A–Z listing in
+`src/modules/ROOT/pages/index.adoc` only in the rarer case that it had to create
+a new category page.
+
+The agent reports the file it changed and the line it added. It leaves the
+change uncommitted in the working tree.
 
 ## Recommended models
 

@@ -14,30 +14,29 @@ license: CC0-1.0
 # Bookmark
 
 Follow a URL supplied by the user, analyze the resource, and add a link to it
-under the most appropriate category of the bookmarks collection. Do not commit
-the change, unless the user expressly asks you to.
+under the most appropriate category of the bookmarks collection. Leave the
+change uncommitted.
 
 ## Parameters
 
-Determine the following information from the surrounding context and
-environment, if possible. If you're uncertain about the required parameters,
-prompt the user for clarification.
+Infer the inputs from the conversation, working directory, and environment.
+Ask the user if a required input is missing or ambiguous.
 
-- **URL — REQUIRED.** A single web resource to be added to the bookmarks. Take
+- **URL (REQUIRED)** — A single web resource to be added to the bookmarks. Take
   it from the user's prompt, or from the resource under discussion in the
   surrounding context.
 
-- **Label — OPTIONAL.** The link text. Derive it from the page's own title or
+- **Label (OPTIONAL)** — The link text. Derive it from the page's own title or
   product name when the user does not supply one.
 
-- **Category — OPTIONAL.** The page the bookmark is filed under, given as a
-  page title or a filename in `src/modules/ROOT/pages/`. Discover it by
-  browsing the hubs when the user does not name one.
+- **Category (OPTIONAL)** — The page the bookmark is filed under, given as a
+  page title or a filename in `src/modules/ROOT/pages/`. Discover it by browsing
+  the hubs when the user does not name one.
 
 ## Success criteria
 
 - Exactly one `.adoc` file in `src/modules/ROOT/pages/` MUST carry a new bullet
-  of the form `* https://host/path[Label]` with the supplied URL.
+  of the form `* https://host/path[Label]` for each supplied URL.
 
 - Re-reading the modified file MUST show the URL present and the bullet
   well-formed, so the change is confirmed rather than assumed.
@@ -54,7 +53,7 @@ prompt the user for clarification.
 - Your final report MUST name the file path written to and the line added, so
   the user can review the placement without searching for it.
 
-## Instructions
+## Step-by-step instructions
 
 1.  Fetch and read the supplied URL. Extract the page title and enough of the
     content to judge what the resource is for.
@@ -72,7 +71,7 @@ prompt the user for clarification.
 
     Prefer the narrowest matching page over the hubs that link to it. But where
     the resource fits a hub and none of its narrower pages, use the hub. Where
-    it fits neither, you MAY create a new category page:
+    it fits neither, create a new category page:
 
     - Give it a self-describing title, eg. `= Rust web frameworks` rather than
       `= Web frameworks` if it's specific to Rust.
@@ -123,14 +122,14 @@ prompt the user for clarification.
 
 ## Edge cases
 
-- The URL is unreachable, or returns an error status. Stop and report the
+- If the URL is unreachable or returns an error status, then stop and report the
   failure. Do not file a bookmark for a page you could not read.
 
-- The same URL is already listed somewhere in the collection. Stop and report
-  the existing entry and its file path, rather than duplicating it.
+- If the same URL is already listed somewhere in the collection, then stop and
+  report the existing entry and its file path, rather than duplicating it.
 
-- The target page is divided into sub-sections. Place the bookmark in the
-  section that best matches the resource. Where no section is clearly
+- If the target page is divided into sub-sections, then place the bookmark in
+  the section that best matches the resource. Where no section is clearly
   appropriate, add it to the top-level list at the start of the page.
 
 ## Examples
