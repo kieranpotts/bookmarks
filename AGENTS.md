@@ -61,6 +61,9 @@ an AsciiDoc/Antora content module and published via the `website` repo to
   in `` `pass:[...]` ``, not plain backticks, to stop auto-linking. AsciiDoc
   auto-links bare URLs, even inside monospace text.
 
+- Agents SHOULD use `tmp/` at the repository root as their scratchpad. Create
+  the directory as needed. Git ignores its contents.
+
 ## Skills
 
 The [`.agents/skills/`](./.agents/skills/) directory provides on-demand skills

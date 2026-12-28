@@ -10,4 +10,5 @@
 # software stacks here: https://github.com/github/gitignore
 #
 
-__*.adoc
+# Temporary files.
+tmp/*
