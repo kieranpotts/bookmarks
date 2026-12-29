@@ -24,11 +24,16 @@ an AsciiDoc/Antora content module and published via the `website` repo to
   alphabetical list of every page, which drives each page's breadcrumb trail.
 
 - **`src/modules/ROOT/pages/`** — One `.adoc` file per category, in a flat
-  directory. Some pages are *hubs* — broad categories that link out to
+  directory. Some pages are _hubs_ — broad categories that link out to
   narrower pages with `xref:`, rather than (or as well as) listing bookmarks.
 
 - **`src/modules/ROOT/pages/index.adoc`** — The landing page. It lists the
   top-level hubs, followed by an A–Z listing of every page.
+
+## Tools
+
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
 
 ## Rules
 
