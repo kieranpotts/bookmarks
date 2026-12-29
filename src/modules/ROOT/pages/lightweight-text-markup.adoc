@@ -26,3 +26,4 @@ markups, used as lighter alternatives to full typesetting systems.
 * https://markdoc.dev/[MarkDoc]
 * https://github.github.com/gfm/[GitHub Flavored Markdown Spec]
 * https://www.markdownguide.org/[The Markdown Guide]
+* https://github.com/rvben/rumdl[rumdl]
