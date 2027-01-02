@@ -33,6 +33,7 @@ Libraries, SDKs, and platforms for building and running custom AI agents. A deve
 * https://developers.openai.com/api/docs/guides/agents-sdk[OpenAI Agents SDK] – OpenAI's library for building agents with their models, with a vendor-run agent loop and built-in tools.
 * https://google.github.io/adk-docs/[Google Agent Development Kit (ADK)] – Google's library for agent development.
 * https://github.com/microsoft/agent-framework[Microsoft Agent Framework] – A production-grade harness for running multi-agent workflows, with workflow orchestration, observability, YAML-based agent definitions, and cloud deployment options. Python and C#/.NET.
+* https://strandsagents.com/[Strands Agents] – AWS's open-source toolkit for production AI agents, providing a complete harness with tools, memory, session and context management, plus evals and sandboxing. Python, TypeScript, and Rust.
 
 == Low-code platforms and self-hosted harnesses
 
