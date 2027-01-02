@@ -16,6 +16,7 @@ top of it.
 
 == Git tools and extensions
 
+* https://diffie.app/[diffie]
 * https://github.com/tj/git-extras/tree/main[git-extras]
 * https://stacked-git.github.io/[Stacked Git]
 
