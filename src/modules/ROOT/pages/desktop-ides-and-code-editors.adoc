@@ -14,6 +14,7 @@ Desktop IDEs and code editors that aren't tied to a single programming language.
 * https://netbeans.apache.org/[NetBeans]
 * https://phcode.dev/[Phoenix Code - fork of Brackets]
 * https://antigravity.google/[Google Antigravity]
+* https://winc.si/manual/[Winc User Manual]
 * https://zed.dev/[Zed (macOS only)]
 * https://netbeans.apache.org/front/main/index.html[Apache NetBeans]
 * https://phcode.io/[Phoenix Code]
